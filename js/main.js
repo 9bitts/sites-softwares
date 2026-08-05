@@ -36,13 +36,67 @@
   /* ---------- Mobile nav toggle ---------- */
   const navToggle = document.getElementById("navToggle");
   const navLinks = document.getElementById("navLinks");
+  let navBackdrop = document.getElementById("navBackdrop");
+
+  function ensureNavBackdrop() {
+    if (navBackdrop || !document.body) return navBackdrop;
+    navBackdrop = document.createElement("div");
+    navBackdrop.id = "navBackdrop";
+    navBackdrop.className = "nav-backdrop";
+    navBackdrop.setAttribute("aria-hidden", "true");
+    document.body.appendChild(navBackdrop);
+    navBackdrop.addEventListener("click", closeNav);
+    return navBackdrop;
+  }
+
+  let navScrollY = 0;
+
+  function openNav() {
+    if (!navLinks || !navToggle) return;
+    ensureNavBackdrop();
+    navScrollY = window.scrollY || window.pageYOffset || 0;
+    navLinks.classList.add("open");
+    navToggle.setAttribute("aria-expanded", "true");
+    navToggle.setAttribute("aria-label", "Fechar menu");
+    document.body.classList.add("nav-open");
+    document.body.style.top = "-" + navScrollY + "px";
+    if (navBackdrop) {
+      navBackdrop.classList.add("show");
+      navBackdrop.setAttribute("aria-hidden", "false");
+    }
+  }
+
+  function closeNav() {
+    if (!navLinks || !navToggle) return;
+    navLinks.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "Abrir menu");
+    document.body.classList.remove("nav-open");
+    document.body.style.top = "";
+    window.scrollTo(0, navScrollY);
+    if (navBackdrop) {
+      navBackdrop.classList.remove("show");
+      navBackdrop.setAttribute("aria-hidden", "true");
+    }
+  }
+
   if (navToggle && navLinks) {
+    ensureNavBackdrop();
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-controls", "navLinks");
     navToggle.addEventListener("click", () => {
-      navLinks.classList.toggle("open");
+      if (navLinks.classList.contains("open")) closeNav();
+      else openNav();
     });
     navLinks.querySelectorAll("a").forEach((a) =>
-      a.addEventListener("click", () => navLinks.classList.remove("open"))
+      a.addEventListener("click", closeNav)
     );
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeNav();
+    });
+    window.addEventListener("resize", () => {
+      if (window.matchMedia("(min-width: 981px)").matches) closeNav();
+    });
   }
 
   /* ---------- GSAP scroll reveal ---------- */
