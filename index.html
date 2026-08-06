@@ -84,7 +84,7 @@
 
       <div class="hero-stats" data-reveal>
         <div class="stat">
-          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-num" data-count="7">0</span>
           <span class="stat-label" data-i18n="hero.stat1">projetos entregues e no ar</span>
         </div>
         <div class="stat">
@@ -437,6 +437,36 @@
 
         <article class="case-card" data-reveal>
           <div class="case-info">
+            <span class="case-tag" data-i18n="casePrumo.tag">CLI · Pré-deploy</span>
+            <h3>prumo</h3>
+            <div class="case-breakdown">
+              <div class="case-block">
+                <span class="case-block-label" data-i18n="portfolio.labelDesafio">Desafio</span>
+                <p data-i18n="casePrumo.desafio">Deploys sobem sem uma checagem consistente de env, segredos e higiene — e o problema só aparece em produção ou tarde demais no CI.</p>
+              </div>
+              <div class="case-block">
+                <span class="case-block-label" data-i18n="portfolio.labelAbordagem">Abordagem</span>
+                <p data-i18n="casePrumo.abordagem">CLI local via npx que audita env, segredos, dependências, segurança, higiene e Docker — sem conta, sem rede na análise e com exit code confiável para o CI.</p>
+              </div>
+              <div class="case-block">
+                <span class="case-block-label" data-i18n="portfolio.labelResultado">Resultado</span>
+                <p data-i18n="casePrumo.resultado">Pacote open source no ar (@9bitts/prumo), com site e integração de CI para quebrar o PR quando o projeto sair do prumo.</p>
+              </div>
+            </div>
+            <ul class="case-tech">
+              <li data-i18n="casePrumo.li1">CLI via npx, zero conta</li>
+              <li data-i18n="casePrumo.li2">Env, segredos e segurança</li>
+              <li data-i18n="casePrumo.li3">Exit code pronto para CI</li>
+              <li data-i18n="casePrumo.li4">Open source</li>
+            </ul>
+          </div>
+          <a class="case-link" href="https://prumo-production-d31f.up.railway.app/" target="_blank" rel="noopener" data-cursor="hover">
+            prumo <span class="arrow">↗</span>
+          </a>
+        </article>
+
+        <article class="case-card" data-reveal>
+          <div class="case-info">
             <span class="case-tag" data-i18n="caseNinebitts.tag">Automação de conteúdo</span>
             <h3>9bitts</h3>
             <p data-i18n="caseNinebitts.desc">Marca autoral de curadoria musical publicada em oito plataformas simultaneamente,
@@ -534,7 +564,7 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/i18n.js?v=5"></script>
+<script src="js/i18n.js?v=6"></script>
 <script src="js/currency.js?v=3"></script>
 <script src="js/main.js?v=3"></script>
 </body>
