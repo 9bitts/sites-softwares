@@ -1,5 +1,7 @@
 import { createServer } from "node:http";
+import { lookup } from "node:dns/promises";
 import { createReadStream, existsSync, statSync } from "node:fs";
+import { isIP } from "node:net";
 import { extname, join, normalize, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Resend } from "resend";
@@ -141,6 +143,7 @@ const TYPES = {
 
 const BLOCKED = new Set(["server.js", "package.json", "package-lock.json", "railway.toml"]);
 const hits = new Map();
+const auditHits = new Map();
 
 function json(res, status, body) {
   const payload = JSON.stringify(body);
@@ -433,6 +436,164 @@ function filePath(urlPath) {
   return full;
 }
 
+function isPrivateIp(raw) {
+  let ip = String(raw || "").toLowerCase().replace(/^\[|\]$/g, "");
+  if (ip.startsWith("::ffff:")) ip = ip.slice(7);
+  if (ip === "::1" || ip === "::" || ip.startsWith("fe80:") || ip.startsWith("fc") || ip.startsWith("fd")) return true;
+  if (ip.includes(":")) return false;
+  const parts = ip.split(".");
+  if (parts.length !== 4) return true;
+  const nums = parts.map((part) => Number(part));
+  if (nums.some((n) => !Number.isInteger(n) || n < 0 || n > 255)) return true;
+  const [a, b] = nums;
+  if (a === 0 || a === 10 || a === 127) return true;
+  if (a === 169 && b === 254) return true;
+  if (a === 172 && b >= 16 && b <= 31) return true;
+  if (a === 192 && b === 168) return true;
+  if (a === 100 && b >= 64 && b <= 127) return true;
+  if (a >= 224) return true;
+  return false;
+}
+
+function auditLimited(ip) {
+  const now = Date.now();
+  const recent = (auditHits.get(ip) || []).filter((t) => now - t < 10 * 60 * 1000);
+  if (recent.length >= 8) {
+    auditHits.set(ip, recent);
+    return true;
+  }
+  recent.push(now);
+  auditHits.set(ip, recent);
+  return false;
+}
+
+function parseAuditTarget(raw) {
+  let value = String(raw || "").trim();
+  if (!value || value.length > 200) return null;
+  if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(value)) value = `https://${value}`;
+  let url;
+  try {
+    url = new URL(value);
+  } catch {
+    return null;
+  }
+  if (url.username || url.password) return null;
+  if (url.protocol !== "http:" && url.protocol !== "https:") return null;
+  if (url.port && url.port !== "80" && url.port !== "443") return null;
+  const host = url.hostname.toLowerCase().replace(/\.$/, "");
+  if (!host || host === "localhost" || host.endsWith(".local") || host.endsWith(".internal") || host.endsWith(".localhost")) {
+    throw Object.assign(new Error("private"), { code: "private" });
+  }
+  const ipKind = isIP(host);
+  if (ipKind && isPrivateIp(host)) {
+    throw Object.assign(new Error("private"), { code: "private" });
+  }
+  if (!ipKind && !host.includes(".")) return null;
+  url.hash = "";
+  return url;
+}
+
+async function assertPublicHost(url) {
+  const host = url.hostname.replace(/^\[|\]$/g, "");
+  if (isIP(host)) {
+    if (isPrivateIp(host)) {
+      throw Object.assign(new Error("private"), { code: "private" });
+    }
+    return;
+  }
+  let records;
+  try {
+    records = await lookup(host, { all: true, verbatim: true });
+  } catch {
+    throw Object.assign(new Error("dns"), { code: "unreachable" });
+  }
+  if (!records.length || records.some((rec) => isPrivateIp(rec.address))) {
+    throw Object.assign(new Error("private"), { code: records.length ? "private" : "unreachable" });
+  }
+}
+
+async function readHtmlSample(response) {
+  const type = response.headers.get("content-type") || "";
+  if (!type.includes("text/html") || !response.body) {
+    await response.body?.cancel();
+    return "";
+  }
+  const reader = response.body.getReader();
+  const chunks = [];
+  let size = 0;
+  while (size < 48000) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.length;
+    chunks.push(value);
+  }
+  await reader.cancel();
+  return Buffer.concat(chunks).toString("utf8").slice(0, 48000).toLowerCase();
+}
+
+async function inspectSite(raw) {
+  let current = parseAuditTarget(raw);
+  if (!current) throw Object.assign(new Error("invalid"), { code: "invalid" });
+  const started = Date.now();
+  for (let hop = 0; hop < 4; hop += 1) {
+    await assertPublicHost(current);
+    let response;
+    try {
+      response = await fetch(current, {
+        method: "GET",
+        redirect: "manual",
+        signal: AbortSignal.timeout(6000),
+        headers: {
+          "User-Agent": "9bitts-site-audit",
+          Accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+        },
+      });
+    } catch (err) {
+      if (err?.name === "TimeoutError" || err?.name === "AbortError") {
+        throw Object.assign(new Error("timeout"), { code: "timeout" });
+      }
+      throw Object.assign(new Error("unreachable"), { code: "unreachable" });
+    }
+    if ([301, 302, 303, 307, 308].includes(response.status)) {
+      const loc = response.headers.get("location");
+      await response.body?.cancel();
+      if (!loc) throw Object.assign(new Error("unreachable"), { code: "unreachable" });
+      current = parseAuditTarget(new URL(loc, current).href);
+      if (!current) throw Object.assign(new Error("private"), { code: "private" });
+      continue;
+    }
+    const html = await readHtmlSample(response);
+    return {
+      host: current.hostname,
+      https: current.protocol === "https:",
+      status: response.status,
+      ms: Date.now() - started,
+      hsts: Boolean(response.headers.get("strict-transport-security")),
+      viewport: html.includes("name=\"viewport\"") || html.includes("name='viewport'"),
+      contact: html.includes("<form") || html.includes("wa.me") || html.includes("whatsapp") || html.includes("mailto:"),
+    };
+  }
+  throw Object.assign(new Error("unreachable"), { code: "unreachable" });
+}
+
+async function handleAudit(req, res) {
+  if (auditLimited(clientIp(req))) {
+    json(res, 429, { error: "rate" });
+    return;
+  }
+  const requestUrl = new URL(req.url || "/", "http://localhost");
+  try {
+    const facts = await inspectSite(requestUrl.searchParams.get("url"));
+    json(res, 200, facts);
+  } catch (err) {
+    const code = err?.code;
+    if (code === "invalid") json(res, 400, { error: "invalid" });
+    else if (code === "private") json(res, 400, { error: "private" });
+    else if (code === "timeout") json(res, 504, { error: "timeout" });
+    else json(res, 502, { error: "unreachable" });
+  }
+}
+
 function serveStatic(req, res) {
   const target = filePath(req.url || "/");
   if (!target || !existsSync(target)) {
@@ -453,6 +614,13 @@ function serveStatic(req, res) {
 
 const server = createServer((req, res) => {
   const pathOnly = (req.url || "/").split("?")[0];
+  if (req.method === "GET" && pathOnly === "/api/audit") {
+    handleAudit(req, res).catch((err) => {
+      console.error(err);
+      if (!res.headersSent) json(res, 500, { error: "unreachable" });
+    });
+    return;
+  }
   if (req.method === "POST" && pathOnly === "/api/proposta") {
     handleProposal(req, res).catch((err) => {
       console.error(err);
