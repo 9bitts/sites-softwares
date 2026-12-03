@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link rel="stylesheet" href="css/style.css?v=8">
 <link rel="stylesheet" href="css/proposta.css?v=6">
 </head>
 <body>
@@ -77,6 +77,26 @@
         <div class="item-list">
 
           <label class="item-row">
+            <input type="radio" name="base" class="builder-input" data-item-key="institucional" data-price="150" data-currency="BRL" data-recurring="true" checked>
+            <div class="item-body">
+              <div class="item-body-head">
+                <h3 data-i18n="item.institucional.title">Site institucional</h3>
+                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
+              </div>
+              <p data-i18n="item.institucional.desc">O plano de agora. Até 6 páginas, no ar em 7 dias, com formulário, WhatsApp e SEO técnico básico.</p>
+              <div class="item-details">
+                <ul>
+                  <li data-i18n="item.institucional.d1">2 horas de ajuste por mês</li>
+                  <li data-i18n="item.institucional.d2">12 meses · cerca de R$ 1.800 no ano</li>
+                  <li data-i18n="item.institucional.d3">Servidor, certificado, DNS e backup do site</li>
+                  <li data-i18n="item.institucional.d4">Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora</li>
+                </ul>
+              </div>
+            </div>
+            <span class="item-price" data-qualifier="perMonth">R$ 150<span class="per" data-i18n="price.perMonth">/mês</span></span>
+          </label>
+
+          <label class="item-row">
             <input type="radio" name="base" class="builder-input" data-item-key="entrada" data-price="90" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
@@ -94,26 +114,6 @@
               </div>
             </div>
             <span class="item-price" data-qualifier="perMonth">R$ 90<span class="per" data-i18n="price.perMonth">/mês</span></span>
-          </label>
-
-          <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="institucional" data-price="150" data-currency="BRL" data-recurring="true">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.institucional.title">Site institucional</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.institucional.desc">Até 6 páginas, com formulário, WhatsApp e SEO técnico básico.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.institucional.d1">2 horas de ajuste por mês</li>
-                  <li data-i18n="item.institucional.d2">12 meses · cerca de R$ 1.800 no ano</li>
-                  <li data-i18n="item.institucional.d3">Servidor, certificado, DNS e backup do site</li>
-                  <li data-i18n="item.institucional.d4">Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price" data-qualifier="perMonth">R$ 150<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
@@ -157,23 +157,23 @@
           </label>
 
           <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="personalizado" data-quote="true" data-currency="BRL" data-recurring="true">
+            <input type="radio" name="base" class="builder-input" data-item-key="personalizado" data-floor="1200" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
                 <h3 data-i18n="item.personalizado.title">Personalizado</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.personalizado.desc">Quando a necessidade não cabe nos planos acima.</p>
+              <p data-i18n="item.personalizado.desc">Fluxo novo, do zero. A partir de R$ 1.200 por mês, em 12 meses.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.personalizado.d1">Avaliamos o caso</li>
-                  <li data-i18n="item.personalizado.d2">O preço é montado depois</li>
+                  <li data-i18n="item.personalizado.d1">Piso de R$ 1.200 por mês</li>
+                  <li data-i18n="item.personalizado.d2">O valor fecha na conversa, nunca abaixo do piso</li>
                   <li data-i18n="item.personalizado.d3">Fluxo novo, do zero, entra aqui</li>
                   <li data-i18n="item.personalizado.d4">O prazo de 12 meses vale quando o preço fecha</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price" data-quote-label="true" data-i18n="price.toQuote">A avaliar</span>
+            <span class="item-price" data-i18n="price.personalizado.price">a partir de R$ 1.200/mês</span>
           </label>
 
         </div>

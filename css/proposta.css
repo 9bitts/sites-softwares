@@ -81,9 +81,9 @@
 .summary-line span:last-child{ color: var(--text); font-family:'JetBrains Mono',monospace; white-space:nowrap; }
 
 .summary-totals{ border-top:1px solid var(--border); padding-top:18px; display:flex; flex-direction:column; gap:8px; }
-.total-row{ display:flex; justify-content:space-between; align-items:baseline; }
-.total-row .label{ font-size:.85rem; color: var(--text-dim); }
-.total-row .value{ font-family:'Space Grotesk',sans-serif; font-size:1.5rem; font-weight:600; }
+.total-row{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.total-row .label{ flex: 0 0 auto; font-size:.85rem; color: var(--text-dim); padding-top: 6px; }
+.total-row .value{ flex: 1 1 auto; min-width: 0; font-family:'Space Grotesk',sans-serif; font-size:1.25rem; font-weight:600; text-align:right; line-height:1.2; }
 .total-row.monthly .value{ font-size:1.1rem; color: var(--accent); }
 
 .summary-cta{ width:100%; margin-top:22px; }

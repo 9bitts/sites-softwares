@@ -222,7 +222,28 @@ img{ max-width:100%; display:block; }
 .guarantee-badge .card-icon{ font-size:.9rem; }
 
 /* ============ PRICING ============ */
-.pricing-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pricing-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.price-lead{
+  margin-bottom: 42px;
+  padding-top: 40px;
+}
+.price-lead h3{ min-height: 0; font-size: 1.6rem; }
+.price-lead .price-range{ font-size: clamp(2rem, 4vw, 2.6rem); }
+.price-lead .price-cta{ margin-top: 26px; display: inline-flex; }
+.price-from{
+  display:block;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .85rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  margin-bottom: 2px;
+}
+.plans-other-title{
+  margin: 8px 0 18px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text-dim);
+}
 .price-card{
   position:relative; background: var(--surface); border:1px solid var(--border); border-radius: var(--radius);
   padding: 32px 26px; transition: transform .35s var(--ease), border-color .35s;
@@ -239,6 +260,11 @@ img{ max-width:100%; display:block; }
 
 /* ============ PORTFOLIO ============ */
 .case-list{ display:flex; flex-direction:column; gap:18px; }
+.portfolio-kicker{ margin: 8px 0 4px; }
+.portfolio-kicker-next{ margin-top: 28px; }
+.portfolio-kicker h3{ font-size: 1.25rem; }
+.portfolio-kicker p{ color: var(--text-dim); margin-top: 8px; max-width: 640px; font-size: .98rem; }
+.case-client{ padding-top: 52px; }
 .case-card{
   position: relative;
   display:flex; justify-content:space-between; align-items:flex-end; gap:40px;
@@ -362,7 +388,7 @@ img{ max-width:100%; display:block; }
     flex-direction:column; align-items:flex-start; gap: 20px;
     padding: 24px 18px;
   }
-  .case-featured{ padding-top: 48px; }
+  .case-featured, .case-client{ padding-top: 48px; }
   .case-badge{ top: 14px; left: 16px; }
   .case-info h3 em{ display: inline; margin-left: 0; }
   .case-tech{ gap: 8px; }

@@ -18,7 +18,7 @@ const PLANS = {
   institucional: { price: 150, quote: false },
   automacao: { price: 390, quote: false },
   sistema: { price: 690, quote: false },
-  personalizado: { price: 0, quote: true },
+  personalizado: { price: 1200, floor: true },
   loja: { price: 290, quote: false },
   api: { price: 290, quote: false },
 };
@@ -57,6 +57,7 @@ const COPY = {
   pt: {
     lang: "pt-BR",
     perMonth: "/mês",
+    from: "a partir de",
     toQuote: "A avaliar",
     visitorTitle: "Sua proposta",
     ownerTitle: "Nova proposta",
@@ -78,6 +79,7 @@ const COPY = {
   en: {
     lang: "en",
     perMonth: "/mo",
+    from: "starting from",
     toQuote: "To be quoted",
     visitorTitle: "Your proposal",
     ownerTitle: "New proposal",
@@ -99,6 +101,7 @@ const COPY = {
   de: {
     lang: "de",
     perMonth: "/Monat",
+    from: "ab",
     toQuote: "Nach Bewertung",
     visitorTitle: "Ihr Angebot",
     ownerTitle: "Neues Angebot",
@@ -200,6 +203,7 @@ function readBody(req) {
 }
 
 function lineAmount(plan, copy) {
+  if (plan.floor) return copy.from + " " + formatBRL(plan.price) + copy.perMonth;
   if (plan.quote) return copy.toQuote;
   return formatBRL(plan.price) + copy.perMonth;
 }
@@ -208,15 +212,19 @@ function buildProposal(lang, keys) {
   const copy = COPY[lang];
   const titles = TITLES[lang];
   let monthly = 0;
+  let floor = 0;
   let quote = false;
   const lines = keys.map((key) => {
     const plan = PLANS[key];
-    if (plan.quote) quote = true;
+    if (plan.floor) floor += plan.price;
+    else if (plan.quote) quote = true;
     else monthly += plan.price;
     return { title: titles[key], amount: lineAmount(plan, copy) };
   });
-  let total = formatBRL(monthly) + copy.perMonth;
-  if (quote && monthly > 0) total = copy.toQuote + " + " + formatBRL(monthly) + copy.perMonth;
+  const sum = monthly + floor;
+  const prefix = floor > 0 ? copy.from + " " : "";
+  let total = prefix + formatBRL(sum) + copy.perMonth;
+  if (quote && sum > 0) total = copy.toQuote + " + " + prefix + formatBRL(sum) + copy.perMonth;
   else if (quote) total = copy.toQuote;
   return { lines, total };
 }

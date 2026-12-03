@@ -7,17 +7,17 @@ window.I18N = {
     nav: { sobre:"Sobre", seguranca:"Segurança", servicos:"Serviços", portfolio:"Portfólio", proposta:"Proposta", falarAgora:"Falar agora" },
     hero: {
       eyebrow:"Disponível para novos projetos · 2026",
-      titleHtml:'Sistemas web que<br><span class="grad-text">funcionam de verdade.</span>',
-      sub:"Construo plataformas sob medida para clínicas, negócios de bem-estar e organizações de saúde — com a segurança e a conformidade que dados sensíveis exigem, desde a primeira linha de código.",
-      cta1:"Iniciar um projeto", cta2:"Ver o portfólio",
+      titleHtml:'Seu site no ar<br><span class="grad-text">em 7 dias.</span>',
+      sub:"Para loja, ótica, associação e negócio que hoje vende no WhatsApp ou no Instagram. Até 6 páginas, o pedido continua no WhatsApp, R$ 150 por mês durante 12 meses. A primeira mensalidade no Pix começa o trabalho.",
+      cta1:"Quero esse site", cta2:"Ver Luk for Me e Ajoia",
       stat1:"projetos entregues e no ar", stat2:"países atendidos", stat3:"código sob medida, zero templates genéricos",
       stat4:"vulnerabilidades de segurança identificadas e corrigidas em auditoria"
     },
     marquee:{ m1:"Next-gen frontend", m2:"Arquitetura de sistemas", m3:"Autenticação & segurança", m4:"Automação & APIs", m5:"Design de interface", m6:"Performance & SEO técnico" },
     sobre:{
       tag:"01 · Sobre",
-      titleHtml:'Não vendo "sites bonitos".<br>Construo <span class="grad-text">sistemas que funcionam.</span>',
-      lead:"Eu não construo para clientes e desapareço. Construo meus próprios produtos e opero cada um em produção: uma plataforma de telemedicina, uma rede profissional verificada, um catálogo de saúde que se busca por sintoma. Cada projeto nasceu de um problema real de negócio — e agora construo o seu com a mesma base. Tecnologia que desaparece e deixa só o resultado.",
+      titleHtml:'Site em 7 dias.<br>Sistema quando o caso <span class="grad-text">pede mais.</span>',
+      lead:"Luk for Me e Ajoia Brasil são entregas para clientes, no ar. Também opero os meus produtos: telemedicina, rede profissional verificada e catálogo de saúde. O site de R$ 150 por mês usa essa mesma base e fica no ar em 7 dias. Um fluxo novo, do zero, começa em R$ 1.200 por mês.",
       card1Title:"Sob medida", card1Desc:"Cada sistema é desenhado a partir do problema do seu negócio — nunca um template genérico adaptado.",
       card2Title:"Tecnologia sólida", card2Desc:"Autenticação, banco de dados, automações e integrações — a mesma base que uso nas minhas plataformas em produção.",
       card3Title:"Parceria contínua", card3Desc:"Manutenção, evolução e suporte depois do lançamento — o projeto não termina na entrega."
@@ -33,23 +33,29 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Serviços",
-      titleHtml:'Um preço <span class="grad-text">por mês.</span>',
-      desc:"Criação inclusa. Doze meses em todos os planos. A primeira mensalidade no Pix começa o trabalho.",
+      titleHtml:'O site que eu entrego <span class="grad-text">agora.</span>',
+      desc:"R$ 150 por mês. 12 meses. Criação inclusa. No ar em 7 dias. A primeira mensalidade no Pix começa o trabalho.",
+      outrosTitle:"Se o caso for outro",
       cta:"Montar minha proposta →",
       guarantee:"Hora além do plano sai a R$ 280 e não acumula. O domínio .com.br custa R$ 40 por ano e fica no seu nome."
     },
     price:{
-      aPartirDe:"a partir de", perMonth:"/mês", featuredBadge:"12 meses", toQuote:"A avaliar",
+      aPartirDe:"a partir de", perMonth:"/mês", featuredBadge:"12 meses", badgeDias:"7 dias", toQuote:"A avaliar",
       entrada:{ title:"Entrada", time:"1 hora por mês", li1:"Uma página, com um objetivo", li2:"Formulário ou botão de WhatsApp", li3:"1 hora de ajuste por mês", li4:"12 meses · cerca de R$ 1.080 no ano" },
-      institucional:{ title:"Site institucional", time:"2 horas por mês", li1:"Até 6 páginas", li2:"Formulário, WhatsApp e SEO técnico básico", li3:"2 horas de ajuste por mês", li4:"12 meses · cerca de R$ 1.800 no ano" },
+      institucional:{ title:"Site institucional", time:"No ar em 7 dias · 2 horas por mês", li1:"Até 6 páginas", li2:"Formulário, WhatsApp e SEO técnico básico", li3:"2 horas de ajuste por mês", li4:"12 meses · cerca de R$ 1.800 no ano", li5:"O mesmo formato da Luk for Me e da Ajoia Brasil" },
       automacao:{ title:"Automação", time:"5 horas por mês", li1:"Um fluxo, com alerta se parar", li2:"Banco pequeno incluso", li3:"5 horas de ajuste por mês", li4:"12 meses · cerca de R$ 4.680 no ano" },
       sistema:{ title:"Sistema em base pronta", time:"12 horas por mês", li1:"Um fluxo, login e painel já existentes", li2:"Banco pequeno incluso", li3:"12 horas de ajuste por mês", li4:"12 meses · cerca de R$ 8.280 no ano" },
-      personalizado:{ title:"Personalizado", time:"Preço depois", price:"A avaliar", li1:"Avaliamos a necessidade", li2:"O preço é montado depois", li3:"Fluxo novo, do zero, entra aqui", li4:"12 meses quando o preço fecha" }
+      personalizado:{ title:"Personalizado", time:"Fluxo novo, do zero", price:"a partir de R$ 1.200/mês", li1:"Piso de R$ 1.200 por mês", li2:"O valor fecha na conversa, nunca abaixo do piso", li3:"Fluxo novo, do zero, entra aqui", li4:"12 meses quando o preço fecha · a partir de R$ 14.400 no ano" }
     },
     portfolio:{
       tag:"04 · Portfólio",
       titleHtml:'Projetos reais, <span class="grad-text">no ar agora.</span>',
-      desc:"Todos os projetos abaixo são meus — produtos que construí e opero em produção. Não é layout, é sistema no ar. É a mesma engenharia que aplico no seu.",
+      desc:"Primeiro, o que já entreguei para clientes. Depois, os produtos que eu mesmo opero. Os dois estão no ar.",
+      clientesTitle:"Para clientes",
+      clientesDesc:"Luk for Me e Ajoia Brasil são entregas. O site de R$ 150 por mês segue esse formato.",
+      produtosTitle:"Produtos que eu opero",
+      produtosDesc:"Telemedicina, catálogo, mensagens e ferramentas que eu mantenho em produção.",
+      badgeCliente:"Cliente",
       badgeMaior:"Maior projeto",
       labelDesafio:"Desafio", labelAbordagem:"Abordagem", labelResultado:"Resultado"
     },
@@ -69,15 +75,15 @@ window.I18N = {
       titleHtml:'Do primeiro contato <span class="grad-text">ao sistema no ar.</span>',
       step1Title:"Diagnóstico", step1Desc:"Entendo sua dor, seu orçamento e seu prazo em uma conversa direta — sem enrolação.",
       step2Title:"Proposta", step2Desc:"Escopo, prazo e investimento definidos por escrito antes de qualquer linha de código.",
-      step3Title:"Construção", step3Desc:"Desenvolvimento com checkpoints de validação — você acompanha o sistema nascer.",
+      step3Title:"Construção", step3Desc:"O site institucional fica no ar em 7 dias. Um sistema maior segue o prazo escrito na proposta.",
       step4Title:"Lançamento & parceria", step4Desc:"Publicação, suporte contínuo e evolução do sistema conforme seu negócio cresce."
     },
     contato:{
       tag:"06 · Contato",
       founderName:"Diego Albs",
       founderRole:"Fundador da 9bitts",
-      titleHtml:'Vamos construir o <span class="grad-text">seu sistema?</span>',
-      desc:"Conte o que você precisa. Respondo com um diagnóstico real, não um roteiro de vendas.",
+      titleHtml:'Quer o site no ar <span class="grad-text">em 7 dias?</span>',
+      desc:"Me chama no WhatsApp com o nome do negócio. O site institucional é R$ 150 por mês. Um sistema novo, do zero, começa em R$ 1.200 por mês.",
       emailBtn:"Enviar e-mail", whatsBtn:"Chamar no WhatsApp"
     },
     footer:{ tagline:"Sistemas web sob medida." },
@@ -90,10 +96,10 @@ window.I18N = {
     group2:{ title:"2. Vigília (opcional)", desc:"Soma na mensalidade. É olho no fluxo, sem hora extra de mudança." },
     item:{
       entrada:{ title:"Entrada", desc:"Uma página, com um objetivo. Formulário ou botão de WhatsApp.", d1:"1 hora de ajuste por mês", d2:"12 meses · cerca de R$ 1.080 no ano", d3:"Servidor, certificado, DNS e backup do site", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
-      institucional:{ title:"Site institucional", desc:"Até 6 páginas, com formulário, WhatsApp e SEO técnico básico.", d1:"2 horas de ajuste por mês", d2:"12 meses · cerca de R$ 1.800 no ano", d3:"Servidor, certificado, DNS e backup do site", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
+      institucional:{ title:"Site institucional", desc:"O plano de agora. Até 6 páginas, no ar em 7 dias, com formulário, WhatsApp e SEO técnico básico.", d1:"2 horas de ajuste por mês", d2:"12 meses · cerca de R$ 1.800 no ano", d3:"Servidor, certificado, DNS e backup do site", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
       automacao:{ title:"Automação", desc:"Um fluxo, com alerta se parar. Banco pequeno incluso.", d1:"5 horas de ajuste por mês", d2:"12 meses · cerca de R$ 4.680 no ano", d3:"Queda do fluxo não consome a hora", d4:"API de terceiro que roda todo dia pode somar a vigília" },
       sistema:{ title:"Sistema em base pronta", desc:"Um fluxo, login e painel que já existem. Banco pequeno incluso.", d1:"12 horas de ajuste por mês", d2:"12 meses · cerca de R$ 8.280 no ano", d3:"Fluxo novo, do zero, entra no personalizado", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
-      personalizado:{ title:"Personalizado", desc:"Quando a necessidade não cabe nos planos acima.", d1:"Avaliamos o caso", d2:"O preço é montado depois", d3:"Fluxo novo, do zero, entra aqui", d4:"O prazo de 12 meses vale quando o preço fecha" },
+      personalizado:{ title:"Personalizado", desc:"Fluxo novo, do zero. A partir de R$ 1.200 por mês, em 12 meses.", d1:"Piso de R$ 1.200 por mês", d2:"O valor fecha na conversa, nunca abaixo do piso", d3:"Fluxo novo, do zero, entra aqui", d4:"O prazo de 12 meses vale quando o preço fecha" },
       loja:{ title:"Loja", desc:"Vitrine com preço e pedido, em cima do plano de site.", d1:"R$ 290 por mês", d2:"Vigília do fluxo da loja", d3:"Sem hora extra de mudança", d4:"A taxa de Pix, cartão e boleto fica na conta de quem vende" },
       api:{ title:"API que roda todo dia", desc:"Um serviço de terceiro ligado o dia inteiro.", d1:"R$ 290 por mês", d2:"Vigília do fluxo", d3:"A tarifa do terceiro é à parte", d4:"Pode ser direto na sua conta ou com teto na mensalidade" }
     },
@@ -117,17 +123,17 @@ window.I18N = {
     nav:{ sobre:"About", seguranca:"Security", servicos:"Services", portfolio:"Portfolio", proposta:"Proposal", falarAgora:"Talk to us" },
     hero:{
       eyebrow:"Available for new projects · 2026",
-      titleHtml:'Web systems that<br><span class="grad-text">actually work.</span>',
-      sub:"I build custom platforms for clinics, wellness businesses and health organizations — with the security and compliance sensitive data demands, from the first line of code.",
-      cta1:"Start a project", cta2:"See the portfolio",
+      titleHtml:'Your site live<br><span class="grad-text">in 7 days.</span>',
+      sub:"For a shop, an optical store, an association, or a business that sells today on WhatsApp or Instagram. Up to 6 pages, the order stays on WhatsApp, R$ 150 per month for 12 months. The first payment, by Pix, starts the work.",
+      cta1:"I want this site", cta2:"See Luk for Me and Ajoia",
       stat1:"projects delivered and live", stat2:"countries served", stat3:"custom code, zero generic templates",
       stat4:"security vulnerabilities identified and fixed in audit"
     },
     marquee:{ m1:"Next-gen frontend", m2:"Systems architecture", m3:"Authentication & security", m4:"Automation & APIs", m5:"Interface design", m6:"Performance & technical SEO" },
     sobre:{
       tag:"01 · About",
-      titleHtml:'I don&#8217;t sell "pretty websites".<br>I build <span class="grad-text">systems that work.</span>',
-      lead:"I don&#8217;t build for clients and disappear. I build my own products and run each one in production: a telehealth platform, a verified professional network, a health catalog searchable by symptom. Every one started as a real business problem — and now I build yours on the same foundation. Technology that disappears and leaves only the result.",
+      titleHtml:'A site in 7 days.<br>A system when the case <span class="grad-text">needs more.</span>',
+      lead:"Luk for Me and Ajoia Brasil are client deliveries, live now. I also run my own products: telehealth, a verified professional network, and a health catalog. The R$ 150 per month site uses that same base and goes live in 7 days. A new flow, from scratch, starts at R$ 1,200 per month.",
       card1Title:"Custom-built", card1Desc:"Every system is designed around your business problem — never a generic template stretched to fit.",
       card2Title:"Solid technology", card2Desc:"Authentication, databases, automations and integrations — the same foundation I use in my own production platforms.",
       card3Title:"Ongoing partnership", card3Desc:"Maintenance, evolution and support after launch — the project doesn&#8217;t end at delivery."
@@ -143,23 +149,29 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Services",
-      titleHtml:'One price <span class="grad-text">per month.</span>',
-      desc:"Creation is included. Twelve months on every plan. The first monthly payment, by Pix, starts the work.",
+      titleHtml:'The site I deliver <span class="grad-text">now.</span>',
+      desc:"R$ 150 per month. 12 months. Creation included. Live in 7 days. The first payment, by Pix, starts the work.",
+      outrosTitle:"If the case is different",
       cta:"Build my proposal →",
       guarantee:"An hour beyond the plan is R$ 280 and does not roll over. A .com.br domain is R$ 40 a year and stays in your name."
     },
     price:{
-      aPartirDe:"starting from", perMonth:"/mo", featuredBadge:"12 months", toQuote:"To be quoted",
+      aPartirDe:"starting from", perMonth:"/mo", featuredBadge:"12 months", badgeDias:"7 days", toQuote:"To be quoted",
       entrada:{ title:"Entry", time:"1 hour per month", li1:"One page, with one goal", li2:"Form or WhatsApp button", li3:"1 hour of adjustments per month", li4:"12 months · about R$ 1,080 a year" },
-      institucional:{ title:"Institutional website", time:"2 hours per month", li1:"Up to 6 pages", li2:"Form, WhatsApp and basic technical SEO", li3:"2 hours of adjustments per month", li4:"12 months · about R$ 1,800 a year" },
+      institucional:{ title:"Institutional website", time:"Live in 7 days · 2 hours per month", li1:"Up to 6 pages", li2:"Form, WhatsApp and basic technical SEO", li3:"2 hours of adjustments per month", li4:"12 months · about R$ 1,800 a year", li5:"The same format as Luk for Me and Ajoia Brasil" },
       automacao:{ title:"Automation", time:"5 hours per month", li1:"One flow, with an alert if it stops", li2:"Small database included", li3:"5 hours of adjustments per month", li4:"12 months · about R$ 4,680 a year" },
       sistema:{ title:"System on an existing base", time:"12 hours per month", li1:"One existing flow, login and panel", li2:"Small database included", li3:"12 hours of adjustments per month", li4:"12 months · about R$ 8,280 a year" },
-      personalizado:{ title:"Custom", time:"Price later", price:"To be quoted", li1:"We assess the need", li2:"The price is set afterward", li3:"A flow built from scratch goes here", li4:"12 months once the price is set" }
+      personalizado:{ title:"Custom", time:"A new flow, from scratch", price:"from R$ 1,200/mo", li1:"Floor of R$ 1,200 per month", li2:"The amount is set in conversation, never below the floor", li3:"A flow built from scratch goes here", li4:"12 months once the price is set · from R$ 14,400 a year" }
     },
     portfolio:{
       tag:"04 · Portfolio",
       titleHtml:'Real projects, <span class="grad-text">live right now.</span>',
-      desc:"Every project below is my own — products I built and run in production. Not a layout, a live system. The same engineering I bring to yours.",
+      desc:"First, what I have already delivered for clients. Then, the products I run myself. Both are live.",
+      clientesTitle:"For clients",
+      clientesDesc:"Luk for Me and Ajoia Brasil are client deliveries. The R$ 150 per month site follows that format.",
+      produtosTitle:"Products I run",
+      produtosDesc:"Telehealth, catalog, messaging, and tools I keep in production.",
+      badgeCliente:"Client",
       badgeMaior:"Biggest project",
       labelDesafio:"Challenge", labelAbordagem:"Approach", labelResultado:"Result"
     },
@@ -179,15 +191,15 @@ window.I18N = {
       titleHtml:'From first contact <span class="grad-text">to system live.</span>',
       step1Title:"Diagnosis", step1Desc:"I understand your pain point, budget and timeline in one direct conversation — no runaround.",
       step2Title:"Proposal", step2Desc:"Scope, timeline and investment defined in writing before a single line of code.",
-      step3Title:"Build", step3Desc:"Development with validation checkpoints — you watch the system come to life.",
+      step3Title:"Build", step3Desc:"The institutional site goes live in 7 days. A larger system follows the timeline written in the proposal.",
       step4Title:"Launch & partnership", step4Desc:"Launch, ongoing support and system evolution as your business grows."
     },
     contato:{
       tag:"06 · Contact",
       founderName:"Diego Albs",
       founderRole:"Founder of 9bitts",
-      titleHtml:'Ready to build <span class="grad-text">your system?</span>',
-      desc:"Tell me what you need. I respond with a real diagnosis, not a sales script.",
+      titleHtml:'Want the site live <span class="grad-text">in 7 days?</span>',
+      desc:"Message me on WhatsApp with the business name. The institutional site is R$ 150 per month. A new system, from scratch, starts at R$ 1,200 per month.",
       emailBtn:"Send an email", whatsBtn:"Message on WhatsApp"
     },
     footer:{ tagline:"Custom web systems." },
@@ -200,10 +212,10 @@ window.I18N = {
     group2:{ title:"2. Vigilance (optional)", desc:"Added to the monthly fee. It watches the flow, with no extra hour for changes." },
     item:{
       entrada:{ title:"Entry", desc:"One page, with one goal. Form or WhatsApp button.", d1:"1 hour of adjustments per month", d2:"12 months · about R$ 1,080 a year", d3:"Server, certificate, DNS and site backup", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
-      institucional:{ title:"Institutional website", desc:"Up to 6 pages, with form, WhatsApp and basic technical SEO.", d1:"2 hours of adjustments per month", d2:"12 months · about R$ 1,800 a year", d3:"Server, certificate, DNS and site backup", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
+      institucional:{ title:"Institutional website", desc:"The plan I deliver now. Up to 6 pages, live in 7 days, with form, WhatsApp and basic technical SEO.", d1:"2 hours of adjustments per month", d2:"12 months · about R$ 1,800 a year", d3:"Server, certificate, DNS and site backup", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
       automacao:{ title:"Automation", desc:"One flow, with an alert if it stops. Small database included.", d1:"5 hours of adjustments per month", d2:"12 months · about R$ 4,680 a year", d3:"A flow outage does not use the hours", d4:"A third-party API that runs every day can add vigilance" },
       sistema:{ title:"System on an existing base", desc:"One existing flow, login and panel. Small database included.", d1:"12 hours of adjustments per month", d2:"12 months · about R$ 8,280 a year", d3:"A flow built from scratch goes to the custom plan", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
-      personalizado:{ title:"Custom", desc:"When the need does not fit the plans above.", d1:"We assess the case", d2:"The price is set afterward", d3:"A flow built from scratch goes here", d4:"The 12-month term applies once the price is set" },
+      personalizado:{ title:"Custom", desc:"A new flow, from scratch. From R$ 1,200 per month, for 12 months.", d1:"Floor of R$ 1,200 per month", d2:"The amount is set in conversation, never below the floor", d3:"A flow built from scratch goes here", d4:"The 12-month term applies once the price is set" },
       loja:{ title:"Store", desc:"A priced storefront with orders, on top of the site plan.", d1:"R$ 290 per month", d2:"Vigilance of the store flow", d3:"No extra hour for changes", d4:"Pix, card and boleto fees stay on the seller account" },
       api:{ title:"API that runs every day", desc:"A third-party service connected all day.", d1:"R$ 290 per month", d2:"Vigilance of the flow", d3:"The third-party fee is separate", d4:"It can be paid on your account or capped inside the monthly fee" }
     },
@@ -228,17 +240,17 @@ window.I18N = {
     nav:{ sobre:"Über uns", seguranca:"Sicherheit", servicos:"Leistungen", portfolio:"Portfolio", proposta:"Angebot", falarAgora:"Jetzt sprechen" },
     hero:{
       eyebrow:"Verfügbar für neue Projekte · 2026",
-      titleHtml:'Web-Systeme, die<br><span class="grad-text">wirklich funktionieren.</span>',
-      sub:"Ich entwickle maßgeschneiderte Plattformen für Kliniken, Wellness-Unternehmen und Gesundheitsorganisationen — mit der Sicherheit und Konformität, die sensible Daten erfordern, von der ersten Zeile Code an.",
-      cta1:"Projekt starten", cta2:"Portfolio ansehen",
+      titleHtml:'Ihre Website live<br><span class="grad-text">in 7 Tagen.</span>',
+      sub:"Für Laden, Optik, Verband oder ein Geschäft, das heute über WhatsApp oder Instagram verkauft. Bis zu 6 Seiten, die Bestellung bleibt auf WhatsApp, R$ 150 pro Monat für 12 Monate. Die erste Zahlung per Pix startet die Arbeit.",
+      cta1:"Ich will diese Website", cta2:"Luk for Me und Ajoia ansehen",
       stat1:"gelieferte, laufende Projekte", stat2:"bediente Länder", stat3:"maßgeschneiderter Code, keine Templates von der Stange",
       stat4:"in der Sicherheitsaudit identifizierte und behobene Schwachstellen"
     },
     marquee:{ m1:"Next-gen frontend", m2:"Systemarchitektur", m3:"Authentifizierung & Sicherheit", m4:"Automatisierung & APIs", m5:"Interface-Design", m6:"Performance & technisches SEO" },
     sobre:{
       tag:"01 · Über uns",
-      titleHtml:'Ich verkaufe keine "schönen Websites".<br>Ich baue <span class="grad-text">Systeme, die funktionieren.</span>',
-      lead:"Ich baue nicht für Kunden und verschwinde. Ich baue meine eigenen Produkte und betreibe jedes davon in Produktion: eine Telemedizin-Plattform, ein verifiziertes Fachnetzwerk, einen nach Symptomen durchsuchbaren Gesundheitskatalog. Jedes entstand aus einem echten Geschäftsproblem — und jetzt baue ich Ihres auf derselben Grundlage. Technologie, die verschwindet und nur das Resultat übrig lässt.",
+      titleHtml:'Website in 7 Tagen.<br>Ein System, wenn der Fall <span class="grad-text">mehr braucht.</span>',
+      lead:"Luk for Me und Ajoia Brasil sind Kundenlieferungen und live. Ich betreibe auch meine eigenen Produkte: Telemedizin, ein verifiziertes Fachnetzwerk und einen Gesundheitskatalog. Die Website für R$ 150 im Monat nutzt dieselbe Basis und geht in 7 Tagen live. Ein neuer Ablauf, von null, beginnt bei R$ 1.200 im Monat.",
       card1Title:"Maßgeschneidert", card1Desc:"Jedes System wird um Ihr Geschäftsproblem herum entworfen — niemals eine angepasste Standardvorlage.",
       card2Title:"Solide Technologie", card2Desc:"Authentifizierung, Datenbanken, Automatisierungen und Integrationen — dieselbe Grundlage, die ich in meinen eigenen Produktionsplattformen nutze.",
       card3Title:"Kontinuierliche Partnerschaft", card3Desc:"Wartung, Weiterentwicklung und Support nach dem Launch — das Projekt endet nicht mit der Lieferung."
@@ -254,23 +266,29 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Leistungen",
-      titleHtml:'Ein Preis <span class="grad-text">pro Monat.</span>',
-      desc:"Erstellung inklusive. Zwölf Monate in jedem Plan. Die erste Monatszahlung per Pix startet die Arbeit.",
+      titleHtml:'Die Website, die ich <span class="grad-text">jetzt liefere.</span>',
+      desc:"R$ 150 pro Monat. 12 Monate. Erstellung inklusive. Live in 7 Tagen. Die erste Zahlung per Pix startet die Arbeit.",
+      outrosTitle:"Wenn der Fall ein anderer ist",
       cta:"Mein Angebot erstellen →",
       guarantee:"Eine Stunde über dem Plan kostet R$ 280 und verfällt. Eine .com.br-Domain kostet R$ 40 im Jahr und bleibt auf Ihren Namen."
     },
     price:{
-      aPartirDe:"ab", perMonth:"/Monat", featuredBadge:"12 Monate", toQuote:"Nach Bewertung",
+      aPartirDe:"ab", perMonth:"/Monat", featuredBadge:"12 Monate", badgeDias:"7 Tage", toQuote:"Nach Bewertung",
       entrada:{ title:"Einstieg", time:"1 Stunde pro Monat", li1:"Eine Seite, mit einem Ziel", li2:"Formular oder WhatsApp-Button", li3:"1 Stunde Anpassung pro Monat", li4:"12 Monate · etwa R$ 1.080 im Jahr" },
-      institucional:{ title:"Unternehmenswebsite", time:"2 Stunden pro Monat", li1:"Bis zu 6 Seiten", li2:"Formular, WhatsApp und grundlegendes technisches SEO", li3:"2 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 1.800 im Jahr" },
+      institucional:{ title:"Unternehmenswebsite", time:"Live in 7 Tagen · 2 Stunden pro Monat", li1:"Bis zu 6 Seiten", li2:"Formular, WhatsApp und grundlegendes technisches SEO", li3:"2 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 1.800 im Jahr", li5:"Dasselbe Format wie Luk for Me und Ajoia Brasil" },
       automacao:{ title:"Automatisierung", time:"5 Stunden pro Monat", li1:"Ein Ablauf, mit Alarm wenn er stoppt", li2:"Kleine Datenbank inklusive", li3:"5 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 4.680 im Jahr" },
       sistema:{ title:"System auf fertiger Basis", time:"12 Stunden pro Monat", li1:"Ein bestehender Ablauf, Login und Bereich", li2:"Kleine Datenbank inklusive", li3:"12 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 8.280 im Jahr" },
-      personalizado:{ title:"Individuell", time:"Preis danach", price:"Nach Bewertung", li1:"Wir prüfen den Bedarf", li2:"Der Preis wird danach festgelegt", li3:"Ein Ablauf von null kommt hierher", li4:"12 Monate, sobald der Preis steht" }
+      personalizado:{ title:"Individuell", time:"Neuer Ablauf, von null", price:"ab R$ 1.200/Monat", li1:"Untergrenze R$ 1.200 pro Monat", li2:"Der Betrag wird im Gespräch festgelegt, nie unter der Untergrenze", li3:"Ein Ablauf von null kommt hierher", li4:"12 Monate, sobald der Preis steht · ab R$ 14.400 im Jahr" }
     },
     portfolio:{
       tag:"04 · Portfolio",
       titleHtml:'Echte Projekte, <span class="grad-text">gerade jetzt live.</span>',
-      desc:"Alle Projekte unten sind meine eigenen — Produkte, die ich gebaut habe und in Produktion betreibe. Kein Layout, ein Live-System. Dieselbe Technik, die ich in Ihres einbringe.",
+      desc:"Zuerst, was ich bereits für Kunden geliefert habe. Danach die Produkte, die ich selbst betreibe. Beides ist live.",
+      clientesTitle:"Für Kunden",
+      clientesDesc:"Luk for Me und Ajoia Brasil sind Kundenlieferungen. Die Website für R$ 150 im Monat folgt diesem Format.",
+      produtosTitle:"Produkte, die ich betreibe",
+      produtosDesc:"Telemedizin, Katalog, Nachrichten und Werkzeuge, die ich in Produktion halte.",
+      badgeCliente:"Kunde",
       badgeMaior:"Größtes Projekt",
       labelDesafio:"Herausforderung", labelAbordagem:"Ansatz", labelResultado:"Ergebnis"
     },
@@ -290,15 +308,15 @@ window.I18N = {
       titleHtml:'Vom ersten Kontakt <span class="grad-text">bis zum Live-System.</span>',
       step1Title:"Diagnose", step1Desc:"Ich verstehe Ihr Problem, Budget und Ihren Zeitrahmen in einem direkten Gespräch — ohne Umschweife.",
       step2Title:"Angebot", step2Desc:"Umfang, Zeitrahmen und Investition werden schriftlich festgelegt, bevor auch nur eine Zeile Code geschrieben wird.",
-      step3Title:"Umsetzung", step3Desc:"Entwicklung mit Validierungs-Checkpoints — Sie verfolgen, wie das System entsteht.",
+      step3Title:"Umsetzung", step3Desc:"Die Unternehmenswebsite geht in 7 Tagen live. Ein größeres System folgt dem Zeitplan aus dem Angebot.",
       step4Title:"Launch & Partnerschaft", step4Desc:"Veröffentlichung, laufender Support und Weiterentwicklung des Systems, während Ihr Unternehmen wächst."
     },
     contato:{
       tag:"06 · Kontakt",
       founderName:"Diego Albs",
       founderRole:"Gründer von 9bitts",
-      titleHtml:'Lassen Sie uns <span class="grad-text">Ihr System bauen.</span>',
-      desc:"Erzählen Sie mir, was Sie brauchen. Ich antworte mit einer echten Diagnose, nicht mit einem Verkaufsskript.",
+      titleHtml:'Soll die Website in <span class="grad-text">7 Tagen live sein?</span>',
+      desc:"Schreiben Sie mir auf WhatsApp den Namen des Geschäfts. Die Unternehmenswebsite kostet R$ 150 im Monat. Ein neues System, von null, beginnt bei R$ 1.200 im Monat.",
       emailBtn:"E-Mail senden", whatsBtn:"Auf WhatsApp schreiben"
     },
     footer:{ tagline:"Individuelle Web-Systeme." },
@@ -311,10 +329,10 @@ window.I18N = {
     group2:{ title:"2. Aufsicht (optional)", desc:"Kommt zur Monatszahlung dazu. Sie wacht über den Ablauf, ohne Extra-Stunde für Änderungen." },
     item:{
       entrada:{ title:"Einstieg", desc:"Eine Seite, mit einem Ziel. Formular oder WhatsApp-Button.", d1:"1 Stunde Anpassung pro Monat", d2:"12 Monate · etwa R$ 1.080 im Jahr", d3:"Server, Zertifikat, DNS und Website-Backup", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
-      institucional:{ title:"Unternehmenswebsite", desc:"Bis zu 6 Seiten, mit Formular, WhatsApp und grundlegendem technischen SEO.", d1:"2 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 1.800 im Jahr", d3:"Server, Zertifikat, DNS und Website-Backup", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
+      institucional:{ title:"Unternehmenswebsite", desc:"Der Plan, den ich jetzt liefere. Bis zu 6 Seiten, live in 7 Tagen, mit Formular, WhatsApp und grundlegendem technischen SEO.", d1:"2 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 1.800 im Jahr", d3:"Server, Zertifikat, DNS und Website-Backup", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
       automacao:{ title:"Automatisierung", desc:"Ein Ablauf, mit Alarm wenn er stoppt. Kleine Datenbank inklusive.", d1:"5 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 4.680 im Jahr", d3:"Ein Ausfall des Ablaufs verbraucht die Stunden nicht", d4:"Eine Drittanbieter-API, die jeden Tag läuft, kann die Aufsicht dazunehmen" },
       sistema:{ title:"System auf fertiger Basis", desc:"Ein bestehender Ablauf, Login und Bereich. Kleine Datenbank inklusive.", d1:"12 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 8.280 im Jahr", d3:"Ein Ablauf von null geht in den individuellen Plan", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
-      personalizado:{ title:"Individuell", desc:"Wenn der Bedarf nicht in die Pläne oben passt.", d1:"Wir prüfen den Fall", d2:"Der Preis wird danach festgelegt", d3:"Ein Ablauf von null kommt hierher", d4:"Die 12 Monate gelten, sobald der Preis steht" },
+      personalizado:{ title:"Individuell", desc:"Neuer Ablauf, von null. Ab R$ 1.200 im Monat, für 12 Monate.", d1:"Untergrenze R$ 1.200 pro Monat", d2:"Der Betrag wird im Gespräch festgelegt, nie unter der Untergrenze", d3:"Ein Ablauf von null kommt hierher", d4:"Die 12 Monate gelten, sobald der Preis steht" },
       loja:{ title:"Shop", desc:"Schaufenster mit Preis und Bestellung, auf dem Website-Plan.", d1:"R$ 290 pro Monat", d2:"Aufsicht über den Shop-Ablauf", d3:"Keine Extra-Stunde für Änderungen", d4:"Pix-, Karten- und Boleto-Gebühren bleiben auf dem Konto des Verkäufers" },
       api:{ title:"API, die jeden Tag läuft", desc:"Ein Drittanbieter-Dienst, der den ganzen Tag verbunden ist.", d1:"R$ 290 pro Monat", d2:"Aufsicht über den Ablauf", d3:"Die Gebühr des Drittanbieters ist separat", d4:"Direkt auf Ihrem Konto oder mit Deckel in der Monatszahlung" }
     },
