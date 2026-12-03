@@ -6,8 +6,6 @@
 (function () {
   "use strict";
 
-  const DEST_EMAIL = "diegoalbs@proton.me";
-
   const inputs = Array.from(document.querySelectorAll(".builder-input"));
   const summaryItems = document.getElementById("summaryItems");
   const summaryEmpty = document.getElementById("summaryEmpty");
@@ -96,6 +94,10 @@
   // Re-render whenever the language changes (updates item names, currency labels, etc.)
   document.addEventListener("i18n:change", function () {
     render();
+    if (confirmMsg && confirmMsg.classList.contains("show")) {
+      const key = confirmMsg.classList.contains("error") ? "summary.error" : (confirmMsg.dataset.msg || "summary.confirmMsg");
+      confirmMsg.textContent = tr(key);
+    }
     document.querySelectorAll(".details-toggle").forEach((btn) => {
       const details = btn.closest(".item-body").querySelector(".item-details");
       const isOpen = details.classList.contains("open");
@@ -116,6 +118,39 @@
     });
   });
 
+  function openMailto(name, email, selected) {
+    let monthly = 0;
+    let quote = false;
+    const lines = selected.map((i) => {
+      const key = i.getAttribute("data-item-key");
+      if (isQuote(i)) quote = true;
+      else monthly += parseFloat(i.getAttribute("data-price")) || 0;
+      return "- " + itemTitle(key) + ": " + lineAmount(i);
+    });
+    let totalText = formatBRL(monthly) + tr("price.perMonth");
+    if (quote && monthly > 0) totalText = tr("price.toQuote") + " + " + formatBRL(monthly) + tr("price.perMonth");
+    else if (quote) totalText = tr("price.toQuote");
+
+    let body = tr("mail.intro") + "\n\n";
+    body += tr("mail.nameLabel") + ": " + name + "\n";
+    body += tr("mail.emailLabel") + ": " + email + "\n\n";
+    body += tr("mail.itemsHeader") + "\n" + lines.join("\n") + "\n\n";
+    body += tr("mail.recorLabel") + " " + totalText + "\n";
+    body += tr("mail.termNote") + "\n";
+
+    const subject = tr("mail.subjectPrefix") + (name || tr("mail.defaultContact"));
+    const mailto =
+      "mailto:" + encodeURIComponent("diegoalbs@proton.me") +
+      "?cc=" + encodeURIComponent(email) +
+      "&subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+
+    window.location.href = mailto;
+    confirmMsg.dataset.msg = "summary.confirmMailto";
+    confirmMsg.textContent = tr("summary.confirmMailto");
+    confirmMsg.classList.add("show");
+  }
+
   // ---------- Email flow ----------
   if (openEmailFormBtn && emailForm) {
     openEmailFormBtn.addEventListener("click", () => {
@@ -129,41 +164,43 @@
       emailForm.classList.toggle("open");
     });
 
-    emailForm.addEventListener("submit", (e) => {
+    emailForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const name = document.getElementById("nameInput").value.trim();
       const email = document.getElementById("emailInput").value.trim();
+      const company = document.getElementById("companyInput");
+      const submitBtn = emailForm.querySelector("button[type='submit']");
+      const submitLabel = submitBtn ? submitBtn.querySelector("span") : null;
       const selected = getSelected();
 
-      let monthly = 0;
-      let quote = false;
-      const lines = selected.map((i) => {
-        const key = i.getAttribute("data-item-key");
-        if (isQuote(i)) quote = true;
-        else monthly += parseFloat(i.getAttribute("data-price")) || 0;
-        return "- " + itemTitle(key) + ": " + lineAmount(i);
-      });
-      let totalText = formatBRL(monthly) + tr("price.perMonth");
-      if (quote && monthly > 0) totalText = tr("price.toQuote") + " + " + formatBRL(monthly) + tr("price.perMonth");
-      else if (quote) totalText = tr("price.toQuote");
+      confirmMsg.classList.remove("show", "error");
+      if (submitBtn) submitBtn.disabled = true;
+      if (submitLabel) submitLabel.textContent = tr("summary.sending");
 
-      let body = tr("mail.intro") + "\n\n";
-      body += tr("mail.nameLabel") + ": " + name + "\n";
-      body += tr("mail.emailLabel") + ": " + email + "\n\n";
-      body += tr("mail.itemsHeader") + "\n" + lines.join("\n") + "\n\n";
-      body += tr("mail.recorLabel") + " " + totalText + "\n";
-      body += tr("mail.termNote") + "\n";
-
-      const subject = tr("mail.subjectPrefix") + (name || tr("mail.defaultContact"));
-      const mailto =
-        "mailto:" + encodeURIComponent(DEST_EMAIL) +
-        "?cc=" + encodeURIComponent(email) +
-        "&subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-      window.location.href = mailto;
-
-      confirmMsg.classList.add("show");
+      try {
+        const response = await fetch("/api/proposta", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            company: company ? company.value : "",
+            lang: currentLang(),
+            requestId: crypto.randomUUID(),
+            items: selected.map((i) => i.getAttribute("data-item-key")),
+          }),
+        });
+        if (!response.ok) throw new Error("send_failed");
+        confirmMsg.dataset.msg = "summary.confirmMsg";
+        confirmMsg.textContent = tr("summary.confirmMsg");
+        confirmMsg.classList.add("show");
+        emailForm.reset();
+      } catch (err) {
+        openMailto(name, email, selected);
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (submitLabel) submitLabel.textContent = tr("summary.sendBtn");
+      }
     });
   }
 })();

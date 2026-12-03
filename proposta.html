@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=7">
-<link rel="stylesheet" href="css/proposta.css?v=5">
+<link rel="stylesheet" href="css/proposta.css?v=6">
 </head>
 <body>
 
@@ -247,13 +247,14 @@
       </button>
 
       <form class="email-form" id="emailForm">
-        <input type="text" id="nameInput" placeholder="Seu nome" data-i18n-ph="summary.namePh" required>
-        <input type="email" id="emailInput" placeholder="Seu melhor e-mail" data-i18n-ph="summary.emailPh" required>
+        <input type="text" id="nameInput" placeholder="Seu nome" data-i18n-ph="summary.namePh" required autocomplete="name">
+        <input type="email" id="emailInput" placeholder="Seu melhor e-mail" data-i18n-ph="summary.emailPh" required autocomplete="email">
+        <input type="text" id="companyInput" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn-ghost" type="submit" data-cursor="hover"><span data-i18n="summary.sendBtn">Enviar proposta</span></button>
-        <p class="email-hint" data-i18n="summary.hint">Vamos abrir seu e-mail já com a proposta pronta para enviar.</p>
+        <p class="email-hint" data-i18n="summary.hint">Enviamos a proposta para o seu e-mail e uma cópia para a 9bitts.</p>
       </form>
 
-      <div class="confirm-msg" id="confirmMsg" data-i18n="summary.confirmMsg">Seu e-mail abriu com a proposta pronta. É só clicar em enviar por lá.</div>
+      <div class="confirm-msg" id="confirmMsg" role="status" data-i18n="summary.confirmMsg">Proposta enviada. Olhe a caixa de entrada e, se não chegar, o spam.</div>
     </aside>
 
   </section>
@@ -272,9 +273,9 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/i18n.js?v=8"></script>
+<script src="js/i18n.js?v=9"></script>
 <script src="js/currency.js?v=4"></script>
 <script src="js/main.js?v=3"></script>
-<script src="js/proposta.js?v=3"></script>
+<script src="js/proposta.js?v=4"></script>
 </body>
 </html>

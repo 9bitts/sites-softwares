@@ -109,6 +109,8 @@
   box-shadow: 0 0 0 1px var(--accent) inset, 0 0 18px rgba(0,240,255,.25);
 }
 .email-hint{ font-size:.75rem; color: var(--text-dimmer); }
+.email-form button[type="submit"]:disabled{ opacity:.55; cursor:progress; }
+.hp{ position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
 
 .confirm-msg{
   display:none; margin-top:18px; padding: 14px 16px; border-radius: 10px;
@@ -116,6 +118,9 @@
   color:#7dffce; font-size:.85rem;
 }
 .confirm-msg.show{ display:block; }
+.confirm-msg.error{
+  background: rgba(255,90,90,0.08); border-color: rgba(255,120,120,0.35); color:#ffb4b4;
+}
 
 @media (max-width: 900px){
   .builder{ grid-template-columns: 1fr; gap: 28px; padding: 12px 0 100px; }
