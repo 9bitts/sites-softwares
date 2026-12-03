@@ -11,9 +11,7 @@
   const inputs = Array.from(document.querySelectorAll(".builder-input"));
   const summaryItems = document.getElementById("summaryItems");
   const summaryEmpty = document.getElementById("summaryEmpty");
-  const totalOneTimeEl = document.getElementById("totalOneTime");
   const totalMonthlyEl = document.getElementById("totalMonthly");
-  const monthlyRow = document.getElementById("monthlyRow");
   const openEmailFormBtn = document.getElementById("openEmailForm");
   const emailForm = document.getElementById("emailForm");
   const confirmMsg = document.getElementById("confirmMsg");
@@ -33,8 +31,18 @@
   }
 
   function formatBRL(value) {
-    // Converte para a moeda correta do idioma atual (BRL/USD/EUR) via js/currency.js
-    return window.formatPrice ? window.formatPrice(value, currentLang()) : "R$ " + value.toLocaleString("pt-BR");
+    return "R$ " + Number(value).toLocaleString("pt-BR");
+  }
+
+  function isQuote(input) {
+    return input.getAttribute("data-quote") === "true";
+  }
+
+  function lineAmount(input) {
+    if (isQuote(input)) return tr("price.toQuote");
+    var price = parseFloat(input.getAttribute("data-price")) || 0;
+    var recurring = input.getAttribute("data-recurring") === "true";
+    return formatBRL(price) + (recurring ? tr("price.perMonth") : "");
   }
 
   function getSelected() {
@@ -56,35 +64,30 @@
     } else {
       summaryEmpty.style.display = "none";
       selected.forEach((i) => {
-        const price = parseFloat(i.getAttribute("data-price")) || 0;
-        const recurring = i.getAttribute("data-recurring") === "true";
         const key = i.getAttribute("data-item-key");
         const line = document.createElement("div");
         line.className = "summary-line";
-        line.innerHTML =
-          "<span>" + itemTitle(key) + "</span><span>" +
-          formatBRL(price) + (recurring ? tr("price.perMonth") : "") + "</span>";
+        line.innerHTML = "<span>" + itemTitle(key) + "</span><span>" + lineAmount(i) + "</span>";
         summaryItems.appendChild(line);
       });
     }
 
-    let oneTime = 0;
     let monthly = 0;
+    let quote = false;
     selected.forEach((i) => {
-      const price = parseFloat(i.getAttribute("data-price")) || 0;
-      if (i.getAttribute("data-recurring") === "true") {
-        monthly += price;
-      } else {
-        oneTime += price;
+      if (isQuote(i)) {
+        quote = true;
+        return;
       }
+      monthly += parseFloat(i.getAttribute("data-price")) || 0;
     });
 
-    totalOneTimeEl.textContent = formatBRL(oneTime);
-    if (monthly > 0) {
-      monthlyRow.style.display = "flex";
-      totalMonthlyEl.textContent = formatBRL(monthly) + tr("price.perMonth");
+    if (quote && monthly > 0) {
+      totalMonthlyEl.textContent = tr("price.toQuote") + " + " + formatBRL(monthly) + tr("price.perMonth");
+    } else if (quote) {
+      totalMonthlyEl.textContent = tr("price.toQuote");
     } else {
-      monthlyRow.style.display = "none";
+      totalMonthlyEl.textContent = formatBRL(monthly) + tr("price.perMonth");
     }
   }
 
@@ -117,7 +120,8 @@
   if (openEmailFormBtn && emailForm) {
     openEmailFormBtn.addEventListener("click", () => {
       const selected = getSelected();
-      if (selected.length === 0) {
+      const hasPlan = selected.some((i) => i.type === "radio");
+      if (!hasPlan) {
         summaryEmpty.textContent = tr("summary.selectAtLeast");
         summaryEmpty.style.display = "block";
         return;
@@ -131,22 +135,24 @@
       const email = document.getElementById("emailInput").value.trim();
       const selected = getSelected();
 
-      let oneTime = 0;
       let monthly = 0;
+      let quote = false;
       const lines = selected.map((i) => {
-        const price = parseFloat(i.getAttribute("data-price")) || 0;
-        const recurring = i.getAttribute("data-recurring") === "true";
         const key = i.getAttribute("data-item-key");
-        if (recurring) monthly += price; else oneTime += price;
-        return "- " + itemTitle(key) + ": " + formatBRL(price) + (recurring ? tr("price.perMonth") : "");
+        if (isQuote(i)) quote = true;
+        else monthly += parseFloat(i.getAttribute("data-price")) || 0;
+        return "- " + itemTitle(key) + ": " + lineAmount(i);
       });
+      let totalText = formatBRL(monthly) + tr("price.perMonth");
+      if (quote && monthly > 0) totalText = tr("price.toQuote") + " + " + formatBRL(monthly) + tr("price.perMonth");
+      else if (quote) totalText = tr("price.toQuote");
 
       let body = tr("mail.intro") + "\n\n";
       body += tr("mail.nameLabel") + ": " + name + "\n";
       body += tr("mail.emailLabel") + ": " + email + "\n\n";
       body += tr("mail.itemsHeader") + "\n" + lines.join("\n") + "\n\n";
-      body += tr("mail.investLabel") + " " + formatBRL(oneTime) + "\n";
-      if (monthly > 0) body += tr("mail.recorLabel") + " " + formatBRL(monthly) + tr("price.perMonth") + "\n";
+      body += tr("mail.recorLabel") + " " + totalText + "\n";
+      body += tr("mail.termNote") + "\n";
 
       const subject = tr("mail.subjectPrefix") + (name || tr("mail.defaultContact"));
       const mailto =

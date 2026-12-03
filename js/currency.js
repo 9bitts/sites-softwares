@@ -1,9 +1,7 @@
 /* ==========================================================
    9bitts — Conversão de moeda por idioma/região
-   MOEDA BASE: EUR. Preços de origem sempre em euro
-   (data-price / data-price-min / data-price-max).
-   DE -> EUR (exibe o valor base) · EN -> USD · PT -> BRL
-   BRL e USD são convertidos a partir do valor em euro.
+   Preços publicados em real (data-price-brl e data-currency="BRL").
+   Esses valores não passam por câmbio.
    ========================================================== */
 
 (function () {
@@ -78,33 +76,36 @@
   window.formatPrice = formatPrice;
   window.getCurrencyLang = getLang;
 
+  function formatBRLFixed(value) {
+    return "R$ " + Number(value).toLocaleString("pt-BR");
+  }
+
+  function perMonth(lang) {
+    return window.t ? window.t(lang, "price.perMonth") : "/mês";
+  }
+
   function renderAllPrices(lang) {
-    // Ranges (cards de serviço)
-    document.querySelectorAll("[data-price-min]").forEach(function (el) {
-      var min = parseFloat(el.getAttribute("data-price-min")) || 0;
-      var max = parseFloat(el.getAttribute("data-price-max")) || 0;
-      var openEnded = el.getAttribute("data-open-ended") === "true";
-      var recurring = el.getAttribute("data-recurring") === "true";
-      var text = formatPrice(min, lang) + " – " + formatPrice(max, lang) + (openEnded ? "+" : "");
-      if (recurring) text += window.t ? window.t(lang, "price.perMonth") : "/mês";
+    document.querySelectorAll("[data-price-brl]").forEach(function (el) {
+      var n = parseFloat(el.getAttribute("data-price-brl"));
+      if (isNaN(n)) return;
+      var text = formatBRLFixed(n);
+      if (el.getAttribute("data-recurring") === "true") text += perMonth(lang);
       el.textContent = text;
     });
 
-    // Valores únicos (itens da proposta)
     document.querySelectorAll("[data-price]").forEach(function (el) {
+      if (el.getAttribute("data-currency") !== "BRL") return;
+      if (el.getAttribute("data-quote") === "true") return;
       var price = parseFloat(el.getAttribute("data-price"));
       if (isNaN(price)) return;
       var label = el.closest(".item-row");
       if (!label) return;
       var span = label.querySelector(".item-price");
-      if (!span) return;
+      if (!span || span.getAttribute("data-quote-label") === "true") return;
       var recurring = el.getAttribute("data-recurring") === "true";
-      var qualifier = span.getAttribute("data-qualifier");
-      var html = formatPrice(price, lang);
-      if (qualifier === "aPartirDe") {
-        html += '<span class="per" data-i18n="price.aPartirDe">' + (window.t ? window.t(lang, "price.aPartirDe") : "a partir de") + "</span>";
-      } else if (qualifier === "perMonth" || recurring) {
-        html += '<span class="per" data-i18n="price.perMonth">' + (window.t ? window.t(lang, "price.perMonth") : "/mês") + "</span>";
+      var html = formatBRLFixed(price);
+      if (recurring) {
+        html += '<span class="per" data-i18n="price.perMonth">' + perMonth(lang) + "</span>";
       }
       span.innerHTML = html;
     });

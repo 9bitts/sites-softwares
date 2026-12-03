@@ -15,6 +15,7 @@
 .builder-main{ display:flex; flex-direction:column; gap: 46px; }
 .builder-group h2{ font-size:1.3rem; font-weight:600; margin-bottom:6px; }
 .builder-group .group-desc{ color: var(--text-dimmer); font-size:.88rem; margin-bottom:20px; }
+.summary-note{ color: var(--text-dimmer); font-size:.82rem; line-height:1.45; margin-top:12px; }
 
 .item-list{ display:flex; flex-direction:column; gap:12px; }
 

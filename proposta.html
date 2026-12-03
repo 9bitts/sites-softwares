@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=7">
-<link rel="stylesheet" href="css/proposta.css?v=4">
+<link rel="stylesheet" href="css/proposta.css?v=5">
 </head>
 <body>
 
@@ -62,9 +62,8 @@
   <section class="proposta-hero">
     <div class="container">
       <span class="tag" data-reveal data-i18n="proposta.tag">Monte sua proposta</span>
-      <h1 data-reveal data-i18n="proposta.h1Html">Selecione o que você <span class="grad-text">precisa.</span><br>Veja o investimento <span class="grad-text">na hora.</span></h1>
-      <p data-reveal data-i18n="proposta.p">Escolha o tipo de projeto e as funcionalidades que fazem sentido pro seu negócio. O valor é
-        atualizado a cada seleção. No final, você recebe um resumo por e-mail — sem compromisso.</p>
+      <h1 data-reveal data-i18n="proposta.h1Html">Um preço <span class="grad-text">por mês.</span><br>A criação <span class="grad-text">já entra.</span></h1>
+      <p data-reveal data-i18n="proposta.p">Escolha o plano. Doze meses. A primeira mensalidade, no Pix, começa o trabalho. No fim, o código é seu. O domínio .com.br custa R$ 40 por ano e fica no seu nome.</p>
     </div>
   </section>
 
@@ -73,354 +72,156 @@
     <div class="builder-main">
 
       <div class="builder-group" data-reveal>
-        <h2 data-i18n="group1.title">1. Tipo de projeto</h2>
-        <p class="group-desc" data-i18n="group1.desc">Escolha a base do seu projeto (selecione uma opção).</p>
+        <h2 data-i18n="group1.title">1. Plano</h2>
+        <p class="group-desc" data-i18n="group1.desc">Escolha um. A criação entra na mensalidade. Hora de ajuste que sobrar no mês encerra.</p>
         <div class="item-list">
 
           <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="landing" data-price="2500">
+            <input type="radio" name="base" class="builder-input" data-item-key="entrada" data-price="90" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.landing.title">Landing page de conversão</h3>
+                <h3 data-i18n="item.entrada.title">Entrada</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.landing.desc">Página única de alta conversão, com copy orientada a resultado e testes de call-to-action.</p>
+              <p data-i18n="item.entrada.desc">Uma página, com um objetivo. Formulário ou botão de WhatsApp.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.landing.d1">Carregamento otimizado para menos de 2 segundos, mesmo em conexão fraca</li>
-                  <li data-i18n="item.landing.d2">Estrutura já pronta para SEO on-page desde o primeiro dia</li>
-                  <li data-i18n="item.landing.d3">Rastreamento de cada clique e envio de formulário configurado</li>
-                  <li data-i18n="item.landing.d4">Layout testado pixel a pixel em qualquer tamanho de tela</li>
+                  <li data-i18n="item.entrada.d1">1 hora de ajuste por mês</li>
+                  <li data-i18n="item.entrada.d2">12 meses · cerca de R$ 1.080 no ano</li>
+                  <li data-i18n="item.entrada.d3">Servidor, certificado, DNS e backup do site</li>
+                  <li data-i18n="item.entrada.d4">Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price">2.500 €</span>
+            <span class="item-price" data-qualifier="perMonth">R$ 90<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="institucional" data-price="4500">
+            <input type="radio" name="base" class="builder-input" data-item-key="institucional" data-price="150" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
                 <h3 data-i18n="item.institucional.title">Site institucional</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.institucional.desc">4–6 páginas responsivas, formulário de contato e SEO técnico básico.</p>
+              <p data-i18n="item.institucional.desc">Até 6 páginas, com formulário, WhatsApp e SEO técnico básico.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.institucional.d1">Código semântico e acessível, sem depender de builders genéricos</li>
-                  <li data-i18n="item.institucional.d2">Formulários protegidos contra envio automatizado (spam/bots)</li>
-                  <li data-i18n="item.institucional.d3">Mapa do site e dados estruturados entregues prontos para buscadores</li>
-                  <li data-i18n="item.institucional.d4">Certificado de segurança e cabeçalhos de proteção configurados</li>
+                  <li data-i18n="item.institucional.d1">2 horas de ajuste por mês</li>
+                  <li data-i18n="item.institucional.d2">12 meses · cerca de R$ 1.800 no ano</li>
+                  <li data-i18n="item.institucional.d3">Servidor, certificado, DNS e backup do site</li>
+                  <li data-i18n="item.institucional.d4">Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price">4.500 €</span>
+            <span class="item-price" data-qualifier="perMonth">R$ 150<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="sistema" data-price="25000">
+            <input type="radio" name="base" class="builder-input" data-item-key="automacao" data-price="390" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.sistema.title">Sistema / plataforma sob medida</h3>
+                <h3 data-i18n="item.automacao.title">Automação</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.sistema.desc">Login, banco de dados e painel administrativo, desenhados para o fluxo real do seu negócio.</p>
+              <p data-i18n="item.automacao.desc">Um fluxo, com alerta se parar. Banco pequeno incluso.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.sistema.d1">Senhas protegidas por hash forte — nunca armazenadas em texto puro</li>
-                  <li data-i18n="item.sistema.d2">Dados sensíveis criptografados de ponta a ponta, mesmo dentro do banco</li>
-                  <li data-i18n="item.sistema.d3">Trilha de auditoria completa: todo acesso e alteração fica registrado</li>
-                  <li data-i18n="item.sistema.d4">Controle rigoroso de permissões, impedindo que um usuário acesse dados de outro</li>
-                  <li data-i18n="item.sistema.d5">Validação de dados em todas as camadas, antes de qualquer gravação</li>
-                  <li data-i18n="item.sistema.d6">Banco de dados versionado, evoluindo sem perder histórico</li>
+                  <li data-i18n="item.automacao.d1">5 horas de ajuste por mês</li>
+                  <li data-i18n="item.automacao.d2">12 meses · cerca de R$ 4.680 no ano</li>
+                  <li data-i18n="item.automacao.d3">Queda do fluxo não consome a hora</li>
+                  <li data-i18n="item.automacao.d4">API de terceiro que roda todo dia pode somar a vigília</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price" data-qualifier="aPartirDe">25.000 €<span class="per" data-i18n="price.aPartirDe">a partir de</span></span>
+            <span class="item-price" data-qualifier="perMonth">R$ 390<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
-            <input type="radio" name="base" class="builder-input" data-item-key="automacao" data-price="3000">
+            <input type="radio" name="base" class="builder-input" data-item-key="sistema" data-price="690" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.automacao.title">Automação / integração personalizada</h3>
+                <h3 data-i18n="item.sistema.title">Sistema em base pronta</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.automacao.desc">Pipelines de conteúdo e integrações via API, publicando ou sincronizando informação sem esforço manual.</p>
+              <p data-i18n="item.sistema.desc">Um fluxo, login e painel que já existem. Banco pequeno incluso.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.automacao.d1">Tarefas repetitivas automatizadas rodando em segundo plano</li>
-                  <li data-i18n="item.automacao.d2">Integração autenticada e criptografada com sistemas externos</li>
-                  <li data-i18n="item.automacao.d3">Monitoramento com alerta automático em caso de falha</li>
-                  <li data-i18n="item.automacao.d4">Reprocessamento automático quando um erro é temporário</li>
+                  <li data-i18n="item.sistema.d1">12 horas de ajuste por mês</li>
+                  <li data-i18n="item.sistema.d2">12 meses · cerca de R$ 8.280 no ano</li>
+                  <li data-i18n="item.sistema.d3">Fluxo novo, do zero, entra no personalizado</li>
+                  <li data-i18n="item.sistema.d4">Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price" data-qualifier="aPartirDe">3.000 €<span class="per" data-i18n="price.aPartirDe">a partir de</span></span>
-          </label>
-
-        </div>
-      </div>
-
-      <div class="builder-group" data-reveal>
-        <h2 data-i18n="group2.title">2. Funcionalidades adicionais</h2>
-        <p class="group-desc" data-i18n="group2.desc">Marque quantas quiser — cada uma soma ao investimento inicial.</p>
-        <div class="item-list">
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="pagina" data-price="250">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.pagina.title">Página extra</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.pagina.desc">Além do padrão incluso no pacote base.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.pagina.d1">Mesmo padrão de performance e responsividade das páginas principais</li>
-                  <li data-i18n="item.pagina.d2">Incluída na mesma estrutura de SEO técnico do restante do site</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">250 €</span>
+            <span class="item-price" data-qualifier="perMonth">R$ 690<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="blog" data-price="900">
+            <input type="radio" name="base" class="builder-input" data-item-key="personalizado" data-quote="true" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.blog.title">Blog integrado</h3>
+                <h3 data-i18n="item.personalizado.title">Personalizado</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.blog.desc">Publicação de conteúdo com categorias e busca.</p>
+              <p data-i18n="item.personalizado.desc">Quando a necessidade não cabe nos planos acima.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.blog.d1">Painel de publicação simples, sem precisar mexer em código</li>
-                  <li data-i18n="item.blog.d2">Endereços de página otimizados para busca em cada artigo</li>
-                  <li data-i18n="item.blog.d3">Busca interna instantânea por palavra-chave</li>
+                  <li data-i18n="item.personalizado.d1">Avaliamos o caso</li>
+                  <li data-i18n="item.personalizado.d2">O preço é montado depois</li>
+                  <li data-i18n="item.personalizado.d3">Fluxo novo, do zero, entra aqui</li>
+                  <li data-i18n="item.personalizado.d4">O prazo de 12 meses vale quando o preço fecha</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price">900 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="ecommerce" data-price="4500">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.ecommerce.title">Loja online / e-commerce</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.ecommerce.desc">Catálogo de produtos, carrinho e checkout.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.ecommerce.d1">Pagamento processado com criptografia de ponta a ponta</li>
-                  <li data-i18n="item.ecommerce.d2">Estoque atualizado automaticamente a cada venda</li>
-                  <li data-i18n="item.ecommerce.d3">Proteção contra fraude nas transações</li>
-                  <li data-i18n="item.ecommerce.d4">Confirmação de pedido enviada automaticamente</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">4.500 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="login" data-price="3500">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.login.title">Login e área do usuário</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.login.desc">Autenticação segura e painel exclusivo por conta.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.login.d1">Senhas nunca armazenadas em texto puro — sempre protegidas por hash forte</li>
-                  <li data-i18n="item.login.d2">Sessões protegidas contra sequestro e reutilização indevida</li>
-                  <li data-i18n="item.login.d3">Recuperação de senha segura, sem expor dados da conta</li>
-                  <li data-i18n="item.login.d4">Isolamento total entre os dados de contas diferentes</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">3.500 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="painel" data-price="4500">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.painel.title">Painel administrativo</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.painel.desc">Gestão de conteúdo, usuários e dados pelo próprio time.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.painel.d1">Permissões configuráveis por tipo de usuário — quem vê e edita o quê</li>
-                  <li data-i18n="item.painel.d2">Registro completo de quem alterou o quê e quando</li>
-                  <li data-i18n="item.painel.d3">Validação de dados antes de qualquer gravação, evitando informação inconsistente</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">4.500 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="pagamentos" data-price="1400">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.pagamentos.title">Integração de pagamentos</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.pagamentos.desc">Pix, cartão e boleto direto no site ou sistema.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.pagamentos.d1">Nenhum dado de cartão trafega ou fica armazenado nos seus servidores</li>
-                  <li data-i18n="item.pagamentos.d2">Confirmação de pagamento validada diretamente com a instituição financeira</li>
-                  <li data-i18n="item.pagamentos.d3">Conciliação automática entre pedidos e pagamentos recebidos</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">1.400 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="apis" data-price="2200">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.apis.title">Automação com APIs externas</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.apis.desc">Integração com ferramentas e sistemas que você já usa.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.apis.d1">Comunicação autenticada e criptografada entre sistemas</li>
-                  <li data-i18n="item.apis.d2">Nova tentativa automática em caso de falha temporária</li>
-                  <li data-i18n="item.apis.d3">Registro de cada chamada, facilitando diagnóstico de problemas</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">2.200 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="mobile" data-price="9000">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.mobile.title">Aplicativo mobile</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.mobile.desc">Complemento nativo ao sistema web, para iOS e Android.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.mobile.d1">Mesma camada de autenticação segura do sistema principal</li>
-                  <li data-i18n="item.mobile.d2">Dados sincronizados em tempo real com a plataforma web</li>
-                  <li data-i18n="item.mobile.d3">Funcionamento parcial mantido mesmo com internet instável</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">9.000 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="multilingue" data-price="1200">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.multilingue.title">Conteúdo multilíngue</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.multilingue.desc">Site ou sistema disponível em mais de um idioma.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.multilingue.d1">Estrutura de tradução organizada, sem duplicar o site inteiro</li>
-                  <li data-i18n="item.multilingue.d2">Detecção automática do idioma do visitante</li>
-                  <li data-i18n="item.multilingue.d3">SEO configurado separadamente para cada idioma</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">1.200 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="seo" data-price="1000">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.seo.title">SEO técnico avançado</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.seo.desc">Estrutura, performance e dados otimizados para buscadores.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.seo.d1">Velocidade de carregamento otimizada nos indicadores usados pelo Google</li>
-                  <li data-i18n="item.seo.d2">Dados estruturados para aparecer melhor nos resultados de busca</li>
-                  <li data-i18n="item.seo.d3">Correção de erros técnicos que prejudicam a indexação</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">1.000 €</span>
-          </label>
-
-          <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="identidade" data-price="1500">
-            <div class="item-body">
-              <div class="item-body-head">
-                <h3 data-i18n="item.identidade.title">Identidade visual / logo</h3>
-                <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
-              </div>
-              <p data-i18n="item.identidade.desc">Logo, paleta de cores e diretrizes básicas de marca.</p>
-              <div class="item-details">
-                <ul>
-                  <li data-i18n="item.identidade.d1">Arquivos entregues em formato vetorial, prontos para qualquer uso</li>
-                  <li data-i18n="item.identidade.d2">Versões adaptadas para fundo claro e escuro</li>
-                  <li data-i18n="item.identidade.d3">Guia rápido de aplicação da marca</li>
-                </ul>
-              </div>
-            </div>
-            <span class="item-price">1.500 €</span>
+            <span class="item-price" data-quote-label="true" data-i18n="price.toQuote">A avaliar</span>
           </label>
 
         </div>
       </div>
 
       <div class="builder-group" data-reveal>
-        <h2 data-i18n="group3.title">3. Recorrência (opcional)</h2>
-        <p class="group-desc" data-i18n="group3.desc">Planos mensais de suporte e evolução contínua — cobrados à parte do investimento inicial.</p>
+        <h2 data-i18n="group2.title">2. Vigília (opcional)</h2>
+        <p class="group-desc" data-i18n="group2.desc">Soma na mensalidade. É olho no fluxo, sem hora extra de mudança.</p>
         <div class="item-list">
 
           <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="manutBasica" data-price="300" data-recurring="true">
+            <input type="checkbox" class="builder-input" data-item-key="loja" data-price="290" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.manutBasica.title">Manutenção mensal básica</h3>
+                <h3 data-i18n="item.loja.title">Loja</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.manutBasica.desc">Hospedagem, backup e monitoramento.</p>
+              <p data-i18n="item.loja.desc">Vitrine com preço e pedido, em cima do plano de site.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.manutBasica.d1">Backups automáticos e testados periodicamente</li>
-                  <li data-i18n="item.manutBasica.d2">Monitoramento contínuo da disponibilidade do site</li>
-                  <li data-i18n="item.manutBasica.d3">Certificado de segurança renovado automaticamente</li>
+                  <li data-i18n="item.loja.d1">R$ 290 por mês</li>
+                  <li data-i18n="item.loja.d2">Vigília do fluxo da loja</li>
+                  <li data-i18n="item.loja.d3">Sem hora extra de mudança</li>
+                  <li data-i18n="item.loja.d4">A taxa de Pix, cartão e boleto fica na conta de quem vende</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price" data-qualifier="perMonth">300 €<span class="per" data-i18n="price.perMonth">/mês</span></span>
+            <span class="item-price" data-qualifier="perMonth">R$ 290<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
           <label class="item-row">
-            <input type="checkbox" class="builder-input" data-item-key="manutCompleta" data-price="600" data-recurring="true">
+            <input type="checkbox" class="builder-input" data-item-key="api" data-price="290" data-currency="BRL" data-recurring="true">
             <div class="item-body">
               <div class="item-body-head">
-                <h3 data-i18n="item.manutCompleta.title">Manutenção mensal completa</h3>
+                <h3 data-i18n="item.api.title">API que roda todo dia</h3>
                 <button type="button" class="details-toggle" data-cursor="hover" data-i18n="summary.verMais">Ver mais detalhes</button>
               </div>
-              <p data-i18n="item.manutCompleta.desc">Tudo da básica, mais pequenas alterações e evolução contínua.</p>
+              <p data-i18n="item.api.desc">Um serviço de terceiro ligado o dia inteiro.</p>
               <div class="item-details">
                 <ul>
-                  <li data-i18n="item.manutCompleta.d1">Tudo do plano básico</li>
-                  <li data-i18n="item.manutCompleta.d2">Prioridade de atendimento em caso de problema</li>
-                  <li data-i18n="item.manutCompleta.d3">Ciclo mensal de pequenas melhorias e ajustes</li>
+                  <li data-i18n="item.api.d1">R$ 290 por mês</li>
+                  <li data-i18n="item.api.d2">Vigília do fluxo</li>
+                  <li data-i18n="item.api.d3">A tarifa do terceiro é à parte</li>
+                  <li data-i18n="item.api.d4">Pode ser direto na sua conta ou com teto na mensalidade</li>
                 </ul>
               </div>
             </div>
-            <span class="item-price" data-qualifier="perMonth">600 €<span class="per" data-i18n="price.perMonth">/mês</span></span>
+            <span class="item-price" data-qualifier="perMonth">R$ 290<span class="per" data-i18n="price.perMonth">/mês</span></span>
           </label>
 
         </div>
@@ -435,13 +236,10 @@
 
       <div class="summary-totals">
         <div class="total-row">
-          <span class="label" data-i18n="summary.investInicial">Investimento inicial</span>
-          <span class="value grad-text" id="totalOneTime">0 €</span>
+          <span class="label" data-i18n="summary.recorrenciaMensal">Mensalidade</span>
+          <span class="value grad-text" id="totalMonthly">R$ 0/mês</span>
         </div>
-        <div class="total-row monthly" id="monthlyRow" style="display:none;">
-          <span class="label" data-i18n="summary.recorrenciaMensal">Recorrência mensal</span>
-          <span class="value" id="totalMonthly">0 €/mês</span>
-        </div>
+        <p class="summary-note" data-i18n="summary.termNote">12 meses. A primeira mensalidade no Pix começa o trabalho. Hora além do plano: R$ 280, e não acumula.</p>
       </div>
 
       <button class="btn btn-primary summary-cta" id="openEmailForm" data-cursor="hover" type="button">
@@ -474,9 +272,9 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/i18n.js?v=7"></script>
-<script src="js/currency.js?v=3"></script>
+<script src="js/i18n.js?v=8"></script>
+<script src="js/currency.js?v=4"></script>
 <script src="js/main.js?v=3"></script>
-<script src="js/proposta.js?v=2"></script>
+<script src="js/proposta.js?v=3"></script>
 </body>
 </html>

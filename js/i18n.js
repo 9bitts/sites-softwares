@@ -33,18 +33,18 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Serviços",
-      titleHtml:'Pacotes claros. <span class="grad-text">Sem letra miúda.</span>',
-      desc:"Escopo, prazo e investimento definidos antes de começar. Cada pacote pode ser ajustado ao seu caso.",
+      titleHtml:'Um preço <span class="grad-text">por mês.</span>',
+      desc:"Criação inclusa. Doze meses em todos os planos. A primeira mensalidade no Pix começa o trabalho.",
       cta:"Montar minha proposta →",
-      guarantee:"Escopo, prazo e preço fechados por escrito antes de qualquer linha de código — sem surpresa na fatura."
+      guarantee:"Hora além do plano sai a R$ 280 e não acumula. O domínio .com.br custa R$ 40 por ano e fica no seu nome."
     },
     price:{
-      aPartirDe:"a partir de", perMonth:"/mês", featuredBadge:"Mais completo",
-      landing:{ title:"Landing page de conversão", time:"1 semana", li1:"Página única de alta conversão", li2:"Copy orientada a resultado", li3:"Testes de call-to-action", li4:"Analytics configurado" },
-      institucional:{ title:"Site institucional", time:"2–3 semanas", li1:"4–6 páginas responsivas", li2:"Formulário de contato integrado", li3:"SEO técnico básico", li4:"Integração com WhatsApp / e-mail" },
-      sistema:{ title:"Sistema / plataforma sob medida", time:"6–16 semanas", li1:"Login e autenticação de usuários", li2:"Banco de dados e painel administrativo", li3:"Arquitetura pensada para escalar", li4:"Modelo usado em Doctor8 e Bálsamo da Natureza" },
-      automacao:{ title:"Automação & integração", time:"2–6 semanas", li1:"Pipelines de conteúdo automatizados", li2:"Integrações via API", li3:"Automação de processos internos", li4:"Modelo usado no motor do 9bitts" },
-      manutencao:{ title:"Manutenção mensal", time:"Recorrente", li1:"Hospedagem e backups", li2:"Pequenas alterações inclusas", li3:"Monitoramento e suporte", li4:"Evolução contínua do sistema" }
+      aPartirDe:"a partir de", perMonth:"/mês", featuredBadge:"12 meses", toQuote:"A avaliar",
+      entrada:{ title:"Entrada", time:"1 hora por mês", li1:"Uma página, com um objetivo", li2:"Formulário ou botão de WhatsApp", li3:"1 hora de ajuste por mês", li4:"12 meses · cerca de R$ 1.080 no ano" },
+      institucional:{ title:"Site institucional", time:"2 horas por mês", li1:"Até 6 páginas", li2:"Formulário, WhatsApp e SEO técnico básico", li3:"2 horas de ajuste por mês", li4:"12 meses · cerca de R$ 1.800 no ano" },
+      automacao:{ title:"Automação", time:"5 horas por mês", li1:"Um fluxo, com alerta se parar", li2:"Banco pequeno incluso", li3:"5 horas de ajuste por mês", li4:"12 meses · cerca de R$ 4.680 no ano" },
+      sistema:{ title:"Sistema em base pronta", time:"12 horas por mês", li1:"Um fluxo, login e painel já existentes", li2:"Banco pequeno incluso", li3:"12 horas de ajuste por mês", li4:"12 meses · cerca de R$ 8.280 no ano" },
+      personalizado:{ title:"Personalizado", time:"Preço depois", price:"A avaliar", li1:"Avaliamos a necessidade", li2:"O preço é montado depois", li3:"Fluxo novo, do zero, entra aqui", li4:"12 meses quando o preço fecha" }
     },
     portfolio:{
       tag:"04 · Portfólio",
@@ -83,41 +83,31 @@ window.I18N = {
     footer:{ tagline:"Sistemas web sob medida." },
     proposta:{
       tag:"Monte sua proposta",
-      h1Html:'Selecione o que você <span class="grad-text">precisa.</span><br>Veja o investimento <span class="grad-text">na hora.</span>',
-      p:"Escolha o tipo de projeto e as funcionalidades que fazem sentido pro seu negócio. O valor é atualizado a cada seleção. No final, você recebe um resumo por e-mail — sem compromisso."
+      h1Html:'Um preço <span class="grad-text">por mês.</span><br>A criação <span class="grad-text">já entra.</span>',
+      p:"Escolha o plano. Doze meses. A primeira mensalidade, no Pix, começa o trabalho. No fim, o código é seu. O domínio .com.br custa R$ 40 por ano e fica no seu nome."
     },
-    group1:{ title:"1. Tipo de projeto", desc:"Escolha a base do seu projeto (selecione uma opção)." },
-    group2:{ title:"2. Funcionalidades adicionais", desc:"Marque quantas quiser — cada uma soma ao investimento inicial." },
-    group3:{ title:"3. Recorrência (opcional)", desc:"Planos mensais de suporte e evolução contínua — cobrados à parte do investimento inicial." },
+    group1:{ title:"1. Plano", desc:"Escolha um. A criação entra na mensalidade. Hora de ajuste que sobrar no mês encerra." },
+    group2:{ title:"2. Vigília (opcional)", desc:"Soma na mensalidade. É olho no fluxo, sem hora extra de mudança." },
     item:{
-      landing:{ title:"Landing page de conversão", desc:"Página única de alta conversão, com copy orientada a resultado e testes de call-to-action.", d1:"Carregamento otimizado para menos de 2 segundos, mesmo em conexão fraca", d2:"Estrutura já pronta para SEO on-page desde o primeiro dia", d3:"Rastreamento de cada clique e envio de formulário configurado", d4:"Layout testado pixel a pixel em qualquer tamanho de tela" },
-      institucional:{ title:"Site institucional", desc:"4–6 páginas responsivas, formulário de contato e SEO técnico básico.", d1:"Código semântico e acessível, sem depender de builders genéricos", d2:"Formulários protegidos contra envio automatizado (spam/bots)", d3:"Mapa do site e dados estruturados entregues prontos para buscadores", d4:"Certificado de segurança e cabeçalhos de proteção configurados" },
-      sistema:{ title:"Sistema / plataforma sob medida", desc:"Login, banco de dados e painel administrativo, desenhados para o fluxo real do seu negócio.", d1:"Senhas protegidas por hash forte — nunca armazenadas em texto puro", d2:"Dados sensíveis criptografados de ponta a ponta, mesmo dentro do banco", d3:"Trilha de auditoria completa: todo acesso e alteração fica registrado", d4:"Controle rigoroso de permissões, impedindo que um usuário acesse dados de outro", d5:"Validação de dados em todas as camadas, antes de qualquer gravação", d6:"Banco de dados versionado, evoluindo sem perder histórico" },
-      automacao:{ title:"Automação / integração personalizada", desc:"Pipelines de conteúdo e integrações via API, publicando ou sincronizando informação sem esforço manual.", d1:"Tarefas repetitivas automatizadas rodando em segundo plano", d2:"Integração autenticada e criptografada com sistemas externos", d3:"Monitoramento com alerta automático em caso de falha", d4:"Reprocessamento automático quando um erro é temporário" },
-      pagina:{ title:"Página extra", desc:"Além do padrão incluso no pacote base.", d1:"Mesmo padrão de performance e responsividade das páginas principais", d2:"Incluída na mesma estrutura de SEO técnico do restante do site" },
-      blog:{ title:"Blog integrado", desc:"Publicação de conteúdo com categorias e busca.", d1:"Painel de publicação simples, sem precisar mexer em código", d2:"Endereços de página otimizados para busca em cada artigo", d3:"Busca interna instantânea por palavra-chave" },
-      ecommerce:{ title:"Loja online / e-commerce", desc:"Catálogo de produtos, carrinho e checkout.", d1:"Pagamento processado com criptografia de ponta a ponta", d2:"Estoque atualizado automaticamente a cada venda", d3:"Proteção contra fraude nas transações", d4:"Confirmação de pedido enviada automaticamente" },
-      login:{ title:"Login e área do usuário", desc:"Autenticação segura e painel exclusivo por conta.", d1:"Senhas nunca armazenadas em texto puro — sempre protegidas por hash forte", d2:"Sessões protegidas contra sequestro e reutilização indevida", d3:"Recuperação de senha segura, sem expor dados da conta", d4:"Isolamento total entre os dados de contas diferentes" },
-      painel:{ title:"Painel administrativo", desc:"Gestão de conteúdo, usuários e dados pelo próprio time.", d1:"Permissões configuráveis por tipo de usuário — quem vê e edita o quê", d2:"Registro completo de quem alterou o quê e quando", d3:"Validação de dados antes de qualquer gravação, evitando informação inconsistente" },
-      pagamentos:{ title:"Integração de pagamentos", desc:"Pix, cartão e boleto direto no site ou sistema.", d1:"Nenhum dado de cartão trafega ou fica armazenado nos seus servidores", d2:"Confirmação de pagamento validada diretamente com a instituição financeira", d3:"Conciliação automática entre pedidos e pagamentos recebidos" },
-      apis:{ title:"Automação com APIs externas", desc:"Integração com ferramentas e sistemas que você já usa.", d1:"Comunicação autenticada e criptografada entre sistemas", d2:"Nova tentativa automática em caso de falha temporária", d3:"Registro de cada chamada, facilitando diagnóstico de problemas" },
-      mobile:{ title:"Aplicativo mobile", desc:"Complemento nativo ao sistema web, para iOS e Android.", d1:"Mesma camada de autenticação segura do sistema principal", d2:"Dados sincronizados em tempo real com a plataforma web", d3:"Funcionamento parcial mantido mesmo com internet instável" },
-      multilingue:{ title:"Conteúdo multilíngue", desc:"Site ou sistema disponível em mais de um idioma.", d1:"Estrutura de tradução organizada, sem duplicar o site inteiro", d2:"Detecção automática do idioma do visitante", d3:"SEO configurado separadamente para cada idioma" },
-      seo:{ title:"SEO técnico avançado", desc:"Estrutura, performance e dados otimizados para buscadores.", d1:"Velocidade de carregamento otimizada nos indicadores usados pelo Google", d2:"Dados estruturados para aparecer melhor nos resultados de busca", d3:"Correção de erros técnicos que prejudicam a indexação" },
-      identidade:{ title:"Identidade visual / logo", desc:"Logo, paleta de cores e diretrizes básicas de marca.", d1:"Arquivos entregues em formato vetorial, prontos para qualquer uso", d2:"Versões adaptadas para fundo claro e escuro", d3:"Guia rápido de aplicação da marca" },
-      manutBasica:{ title:"Manutenção mensal básica", desc:"Hospedagem, backup e monitoramento.", d1:"Backups automáticos e testados periodicamente", d2:"Monitoramento contínuo da disponibilidade do site", d3:"Certificado de segurança renovado automaticamente" },
-      manutCompleta:{ title:"Manutenção mensal completa", desc:"Tudo da básica, mais pequenas alterações e evolução contínua.", d1:"Tudo do plano básico", d2:"Prioridade de atendimento em caso de problema", d3:"Ciclo mensal de pequenas melhorias e ajustes" }
+      entrada:{ title:"Entrada", desc:"Uma página, com um objetivo. Formulário ou botão de WhatsApp.", d1:"1 hora de ajuste por mês", d2:"12 meses · cerca de R$ 1.080 no ano", d3:"Servidor, certificado, DNS e backup do site", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
+      institucional:{ title:"Site institucional", desc:"Até 6 páginas, com formulário, WhatsApp e SEO técnico básico.", d1:"2 horas de ajuste por mês", d2:"12 meses · cerca de R$ 1.800 no ano", d3:"Servidor, certificado, DNS e backup do site", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
+      automacao:{ title:"Automação", desc:"Um fluxo, com alerta se parar. Banco pequeno incluso.", d1:"5 horas de ajuste por mês", d2:"12 meses · cerca de R$ 4.680 no ano", d3:"Queda do fluxo não consome a hora", d4:"API de terceiro que roda todo dia pode somar a vigília" },
+      sistema:{ title:"Sistema em base pronta", desc:"Um fluxo, login e painel que já existem. Banco pequeno incluso.", d1:"12 horas de ajuste por mês", d2:"12 meses · cerca de R$ 8.280 no ano", d3:"Fluxo novo, do zero, entra no personalizado", d4:"Defeito do que foi entregue, nos primeiros 60 dias, não consome a hora" },
+      personalizado:{ title:"Personalizado", desc:"Quando a necessidade não cabe nos planos acima.", d1:"Avaliamos o caso", d2:"O preço é montado depois", d3:"Fluxo novo, do zero, entra aqui", d4:"O prazo de 12 meses vale quando o preço fecha" },
+      loja:{ title:"Loja", desc:"Vitrine com preço e pedido, em cima do plano de site.", d1:"R$ 290 por mês", d2:"Vigília do fluxo da loja", d3:"Sem hora extra de mudança", d4:"A taxa de Pix, cartão e boleto fica na conta de quem vende" },
+      api:{ title:"API que roda todo dia", desc:"Um serviço de terceiro ligado o dia inteiro.", d1:"R$ 290 por mês", d2:"Vigília do fluxo", d3:"A tarifa do terceiro é à parte", d4:"Pode ser direto na sua conta ou com teto na mensalidade" }
     },
     summary:{
-      title:"Sua proposta", empty:"Nenhum item selecionado ainda.",
-      investInicial:"Investimento inicial", recorrenciaMensal:"Recorrência mensal",
+      title:"Sua proposta", empty:"Nenhum plano selecionado ainda.",
+      recorrenciaMensal:"Mensalidade",
       saveBtn:"Salvar e receber por e-mail", namePh:"Seu nome", emailPh:"Seu melhor e-mail",
       sendBtn:"Enviar proposta", hint:"Vamos abrir seu e-mail já com a proposta pronta para enviar.",
       confirmMsg:"Seu e-mail abriu com a proposta pronta. É só clicar em enviar por lá.",
-      selectAtLeast:"Selecione ao menos um item antes de continuar.",
-      verMais:"Ver mais detalhes", verMenos:"Ver menos detalhes"
+      selectAtLeast:"Selecione um plano antes de continuar.",
+      verMais:"Ver mais detalhes", verMenos:"Ver menos detalhes",
+      termNote:"12 meses. A primeira mensalidade no Pix começa o trabalho. Hora além do plano: R$ 280, e não acumula."
     },
-    mail:{ intro:"Nova proposta montada pelo site 9bitts", nameLabel:"Nome", emailLabel:"E-mail", itemsHeader:"Itens selecionados:", investLabel:"Investimento inicial:", recorLabel:"Recorrência mensal:", subjectPrefix:"Proposta 9bitts - ", defaultContact:"Novo contato" }
+    mail:{ intro:"Nova proposta montada pelo site 9bitts", nameLabel:"Nome", emailLabel:"E-mail", itemsHeader:"Plano selecionado:", investLabel:"Mensalidade:", recorLabel:"Mensalidade:", subjectPrefix:"Proposta 9bitts - ", defaultContact:"Novo contato", termNote:"Prazo de 12 meses. Criação inclusa. Domínio .com.br: R$ 40 por ano, no nome do cliente. Hora além do plano: R$ 280, sem acumular." }
   },
 
   en: {
@@ -150,18 +140,18 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Services",
-      titleHtml:'Clear packages. <span class="grad-text">No fine print.</span>',
-      desc:"Scope, timeline and investment defined before we start. Every package can be adjusted to your case.",
+      titleHtml:'One price <span class="grad-text">per month.</span>',
+      desc:"Creation is included. Twelve months on every plan. The first monthly payment, by Pix, starts the work.",
       cta:"Build my proposal →",
-      guarantee:"Scope, timeline and price locked in writing before a single line of code — no surprises on the invoice."
+      guarantee:"An hour beyond the plan is R$ 280 and does not roll over. A .com.br domain is R$ 40 a year and stays in your name."
     },
     price:{
-      aPartirDe:"starting from", perMonth:"/mo", featuredBadge:"Most complete",
-      landing:{ title:"Conversion landing page", time:"1 week", li1:"High-conversion single page", li2:"Results-driven copywriting", li3:"Call-to-action testing", li4:"Analytics set up" },
-      institucional:{ title:"Institutional website", time:"2–3 weeks", li1:"4–6 responsive pages", li2:"Integrated contact form", li3:"Basic technical SEO", li4:"WhatsApp / email integration" },
-      sistema:{ title:"Custom system / platform", time:"6–16 weeks", li1:"User login & authentication", li2:"Database and admin panel", li3:"Architecture designed to scale", li4:"Same model used in Doctor8 and Bálsamo da Natureza" },
-      automacao:{ title:"Automation & integration", time:"2–6 weeks", li1:"Automated content pipelines", li2:"API integrations", li3:"Internal process automation", li4:"Same model used in the 9bitts engine" },
-      manutencao:{ title:"Monthly maintenance", time:"Recurring", li1:"Hosting and backups", li2:"Small changes included", li3:"Monitoring and support", li4:"Continuous system evolution" }
+      aPartirDe:"starting from", perMonth:"/mo", featuredBadge:"12 months", toQuote:"To be quoted",
+      entrada:{ title:"Entry", time:"1 hour per month", li1:"One page, with one goal", li2:"Form or WhatsApp button", li3:"1 hour of adjustments per month", li4:"12 months · about R$ 1,080 a year" },
+      institucional:{ title:"Institutional website", time:"2 hours per month", li1:"Up to 6 pages", li2:"Form, WhatsApp and basic technical SEO", li3:"2 hours of adjustments per month", li4:"12 months · about R$ 1,800 a year" },
+      automacao:{ title:"Automation", time:"5 hours per month", li1:"One flow, with an alert if it stops", li2:"Small database included", li3:"5 hours of adjustments per month", li4:"12 months · about R$ 4,680 a year" },
+      sistema:{ title:"System on an existing base", time:"12 hours per month", li1:"One existing flow, login and panel", li2:"Small database included", li3:"12 hours of adjustments per month", li4:"12 months · about R$ 8,280 a year" },
+      personalizado:{ title:"Custom", time:"Price later", price:"To be quoted", li1:"We assess the need", li2:"The price is set afterward", li3:"A flow built from scratch goes here", li4:"12 months once the price is set" }
     },
     portfolio:{
       tag:"04 · Portfolio",
@@ -200,41 +190,32 @@ window.I18N = {
     footer:{ tagline:"Custom web systems." },
     proposta:{
       tag:"Build your proposal",
-      h1Html:'Select what you <span class="grad-text">need.</span><br>See the investment <span class="grad-text">instantly.</span>',
-      p:"Choose your project type and the features that make sense for your business. The total updates with every selection. At the end, you&#8217;ll receive a summary by email — no strings attached."
+      h1Html:'One price <span class="grad-text">per month.</span><br>Creation <span class="grad-text">is included.</span>',
+      p:"Choose the plan. Twelve months. The first monthly payment, by Pix, starts the work. At the end, the code is yours. A .com.br domain costs R$ 40 a year and stays in your name."
     },
-    group1:{ title:"1. Project type", desc:"Choose the foundation of your project (select one option)." },
-    group2:{ title:"2. Additional features", desc:"Check as many as you like — each one adds to the upfront investment." },
-    group3:{ title:"3. Recurring plan (optional)", desc:"Monthly support and evolution plans — billed separately from the upfront investment." },
+    group1:{ title:"1. Plan", desc:"Choose one. Creation is inside the monthly fee. Adjustment hours left at the end of the month expire." },
+    group2:{ title:"2. Vigilance (optional)", desc:"Added to the monthly fee. It watches the flow, with no extra hour for changes." },
     item:{
-      landing:{ title:"Conversion landing page", desc:"High-conversion single page, with results-driven copy and call-to-action testing.", d1:"Load time optimized to under 2 seconds, even on a weak connection", d2:"On-page SEO structure ready from day one", d3:"Tracking set up for every click and form submission", d4:"Layout tested pixel-by-pixel on any screen size" },
-      institucional:{ title:"Institutional website", desc:"4–6 responsive pages, contact form and basic technical SEO.", d1:"Semantic, accessible code, without relying on generic website builders", d2:"Forms protected against automated submissions (spam/bots)", d3:"Sitemap and structured data delivered ready for search engines", d4:"Security certificate and protective headers configured" },
-      sistema:{ title:"Custom system / platform", desc:"Login, database and admin panel, designed around your business&#8217;s actual workflow.", d1:"Passwords protected with strong hashing — never stored in plain text", d2:"Sensitive data encrypted end-to-end, even within the database", d3:"Full audit trail: every access and change is logged", d4:"Strict permission controls, preventing one user from accessing another&#8217;s data", d5:"Data validation at every layer, before any record is saved", d6:"Versioned database, evolving without losing history" },
-      automacao:{ title:"Custom automation / integration", desc:"Content pipelines and API integrations, publishing or syncing information without manual effort.", d1:"Repetitive tasks automated and running in the background", d2:"Authenticated, encrypted integration with external systems", d3:"Monitoring with automatic alerts in case of failure", d4:"Automatic retry when an error is temporary" },
-      pagina:{ title:"Extra page", desc:"Beyond the standard amount included in the base package.", d1:"Same performance and responsiveness standard as the main pages", d2:"Included in the same technical SEO structure as the rest of the site" },
-      blog:{ title:"Integrated blog", desc:"Content publishing with categories and search.", d1:"Simple publishing panel, no code required", d2:"Search-optimized URLs for every article", d3:"Instant internal keyword search" },
-      ecommerce:{ title:"Online store / e-commerce", desc:"Product catalog, cart and checkout.", d1:"Payments processed with end-to-end encryption", d2:"Inventory updated automatically with every sale", d3:"Fraud protection on transactions", d4:"Order confirmation sent automatically" },
-      login:{ title:"Login & user area", desc:"Secure authentication and a dedicated panel per account.", d1:"Passwords never stored in plain text — always protected with strong hashing", d2:"Sessions protected against hijacking and improper reuse", d3:"Secure password recovery, without exposing account data", d4:"Full isolation between different accounts&#8217; data" },
-      painel:{ title:"Admin panel", desc:"Content, user and data management handled by your own team.", d1:"Configurable permissions by user type — who sees and edits what", d2:"Full log of who changed what and when", d3:"Data validation before any save, preventing inconsistent information" },
-      pagamentos:{ title:"Payment integration", desc:"Instant transfer, card and bank slip payments built into your site or system.", d1:"No card data ever passes through or is stored on your servers", d2:"Payment confirmation validated directly with the financial institution", d3:"Automatic reconciliation between orders and payments received" },
-      apis:{ title:"Automation with external APIs", desc:"Integration with tools and systems you already use.", d1:"Authenticated, encrypted communication between systems", d2:"Automatic retry in case of temporary failure", d3:"Logging of every call, making it easier to diagnose issues" },
-      mobile:{ title:"Mobile app", desc:"Native companion to the web system, for iOS and Android.", d1:"Same secure authentication layer as the main system", d2:"Data synced in real time with the web platform", d3:"Partial functionality maintained even with unstable internet" },
-      multilingue:{ title:"Multilingual content", desc:"Website or system available in more than one language.", d1:"Organized translation structure, without duplicating the entire site", d2:"Automatic detection of the visitor&#8217;s language", d3:"SEO configured separately for each language" },
-      seo:{ title:"Advanced technical SEO", desc:"Structure, performance and data optimized for search engines.", d1:"Load speed optimized on the metrics Google actually uses", d2:"Structured data to stand out better in search results", d3:"Fixes for technical errors that hurt indexing" },
-      identidade:{ title:"Visual identity / logo", desc:"Logo, color palette and basic brand guidelines.", d1:"Files delivered in vector format, ready for any use", d2:"Versions adapted for light and dark backgrounds", d3:"Quick brand usage guide" },
-      manutBasica:{ title:"Basic monthly maintenance", desc:"Hosting, backup and monitoring.", d1:"Automatic backups, periodically tested", d2:"Continuous monitoring of site availability", d3:"Security certificate renewed automatically" },
-      manutCompleta:{ title:"Full monthly maintenance", desc:"Everything in the basic plan, plus small changes and continuous evolution.", d1:"Everything in the basic plan", d2:"Priority support in case of an issue", d3:"Monthly cycle of small improvements and adjustments" }
+      entrada:{ title:"Entry", desc:"One page, with one goal. Form or WhatsApp button.", d1:"1 hour of adjustments per month", d2:"12 months · about R$ 1,080 a year", d3:"Server, certificate, DNS and site backup", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
+      institucional:{ title:"Institutional website", desc:"Up to 6 pages, with form, WhatsApp and basic technical SEO.", d1:"2 hours of adjustments per month", d2:"12 months · about R$ 1,800 a year", d3:"Server, certificate, DNS and site backup", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
+      automacao:{ title:"Automation", desc:"One flow, with an alert if it stops. Small database included.", d1:"5 hours of adjustments per month", d2:"12 months · about R$ 4,680 a year", d3:"A flow outage does not use the hours", d4:"A third-party API that runs every day can add vigilance" },
+      sistema:{ title:"System on an existing base", desc:"One existing flow, login and panel. Small database included.", d1:"12 hours of adjustments per month", d2:"12 months · about R$ 8,280 a year", d3:"A flow built from scratch goes to the custom plan", d4:"A defect in what was delivered, in the first 60 days, does not use the hour" },
+      personalizado:{ title:"Custom", desc:"When the need does not fit the plans above.", d1:"We assess the case", d2:"The price is set afterward", d3:"A flow built from scratch goes here", d4:"The 12-month term applies once the price is set" },
+      loja:{ title:"Store", desc:"A priced storefront with orders, on top of the site plan.", d1:"R$ 290 per month", d2:"Vigilance of the store flow", d3:"No extra hour for changes", d4:"Pix, card and boleto fees stay on the seller account" },
+      api:{ title:"API that runs every day", desc:"A third-party service connected all day.", d1:"R$ 290 per month", d2:"Vigilance of the flow", d3:"The third-party fee is separate", d4:"It can be paid on your account or capped inside the monthly fee" }
     },
     summary:{
-      title:"Your proposal", empty:"No items selected yet.",
-      investInicial:"Upfront investment", recorrenciaMensal:"Monthly recurring",
+      title:"Your proposal", empty:"No plan selected yet.",
+      recorrenciaMensal:"Monthly fee",
       saveBtn:"Save and receive by email", namePh:"Your name", emailPh:"Your best email",
-      sendBtn:"Send proposal", hint:"We&#8217;ll open your email app with the proposal ready to send.",
-      confirmMsg:"Your email app opened with the proposal ready. Just hit send there.",
-      selectAtLeast:"Select at least one item before continuing.",
-      verMais:"See more details", verMenos:"See less"
+      sendBtn:"Send proposal", hint:"We will open your email with the proposal ready to send.",
+      confirmMsg:"Your email opened with the proposal ready. Just send it from there.",
+      selectAtLeast:"Select a plan before continuing.",
+      verMais:"See more details", verMenos:"See fewer details",
+      termNote:"12 months. The first monthly payment by Pix starts the work. An hour beyond the plan is R$ 280 and does not roll over."
     },
-    mail:{ intro:"New proposal built on the 9bitts website", nameLabel:"Name", emailLabel:"Email", itemsHeader:"Selected items:", investLabel:"Upfront investment:", recorLabel:"Monthly recurring:", subjectPrefix:"9bitts Proposal - ", defaultContact:"New contact" }
+    mail:{ intro:"New proposal built on the 9bitts website", nameLabel:"Name", emailLabel:"Email", itemsHeader:"Selected plan:", investLabel:"Monthly fee:", recorLabel:"Monthly fee:", subjectPrefix:"9bitts Proposal - ", defaultContact:"New contact", termNote:"12-month term. Creation included. .com.br domain: R$ 40 a year, in the client name. Hour beyond the plan: R$ 280, and it does not roll over." }
+
   },
 
   de: {
@@ -267,18 +248,18 @@ window.I18N = {
     },
     servicos:{
       tag:"03 · Leistungen",
-      titleHtml:'Klare Pakete. <span class="grad-text">Ohne Kleingedrucktes.</span>',
-      desc:"Umfang, Zeitrahmen und Investition werden vor Projektbeginn festgelegt. Jedes Paket kann an Ihren Fall angepasst werden.",
+      titleHtml:'Ein Preis <span class="grad-text">pro Monat.</span>',
+      desc:"Erstellung inklusive. Zwölf Monate in jedem Plan. Die erste Monatszahlung per Pix startet die Arbeit.",
       cta:"Mein Angebot erstellen →",
-      guarantee:"Umfang, Zeitrahmen und Preis schriftlich festgelegt, bevor auch nur eine Zeile Code geschrieben wird — keine Überraschungen auf der Rechnung."
+      guarantee:"Eine Stunde über dem Plan kostet R$ 280 und verfällt. Eine .com.br-Domain kostet R$ 40 im Jahr und bleibt auf Ihren Namen."
     },
     price:{
-      aPartirDe:"ab", perMonth:"/Monat", featuredBadge:"Umfangreichstes",
-      landing:{ title:"Conversion-Landingpage", time:"1 Woche", li1:"Einzelseite mit hoher Conversion", li2:"Ergebnisorientiertes Copywriting", li3:"Call-to-Action-Tests", li4:"Analytics eingerichtet" },
-      institucional:{ title:"Unternehmenswebsite", time:"2–3 Wochen", li1:"4–6 responsive Seiten", li2:"Integriertes Kontaktformular", li3:"Grundlegendes technisches SEO", li4:"WhatsApp-/E-Mail-Integration" },
-      sistema:{ title:"Individuelles System / Plattform", time:"6–16 Wochen", li1:"Benutzer-Login & Authentifizierung", li2:"Datenbank und Admin-Bereich", li3:"Auf Skalierung ausgelegte Architektur", li4:"Gleiches Modell wie bei Doctor8 und Bálsamo da Natureza" },
-      automacao:{ title:"Automatisierung & Integration", time:"2–6 Wochen", li1:"Automatisierte Content-Pipelines", li2:"API-Integrationen", li3:"Automatisierung interner Prozesse", li4:"Gleiches Modell wie im 9bitts-Motor" },
-      manutencao:{ title:"Monatliche Wartung", time:"Wiederkehrend", li1:"Hosting und Backups", li2:"Kleine Änderungen inklusive", li3:"Monitoring und Support", li4:"Kontinuierliche Weiterentwicklung des Systems" }
+      aPartirDe:"ab", perMonth:"/Monat", featuredBadge:"12 Monate", toQuote:"Nach Bewertung",
+      entrada:{ title:"Einstieg", time:"1 Stunde pro Monat", li1:"Eine Seite, mit einem Ziel", li2:"Formular oder WhatsApp-Button", li3:"1 Stunde Anpassung pro Monat", li4:"12 Monate · etwa R$ 1.080 im Jahr" },
+      institucional:{ title:"Unternehmenswebsite", time:"2 Stunden pro Monat", li1:"Bis zu 6 Seiten", li2:"Formular, WhatsApp und grundlegendes technisches SEO", li3:"2 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 1.800 im Jahr" },
+      automacao:{ title:"Automatisierung", time:"5 Stunden pro Monat", li1:"Ein Ablauf, mit Alarm wenn er stoppt", li2:"Kleine Datenbank inklusive", li3:"5 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 4.680 im Jahr" },
+      sistema:{ title:"System auf fertiger Basis", time:"12 Stunden pro Monat", li1:"Ein bestehender Ablauf, Login und Bereich", li2:"Kleine Datenbank inklusive", li3:"12 Stunden Anpassung pro Monat", li4:"12 Monate · etwa R$ 8.280 im Jahr" },
+      personalizado:{ title:"Individuell", time:"Preis danach", price:"Nach Bewertung", li1:"Wir prüfen den Bedarf", li2:"Der Preis wird danach festgelegt", li3:"Ein Ablauf von null kommt hierher", li4:"12 Monate, sobald der Preis steht" }
     },
     portfolio:{
       tag:"04 · Portfolio",
@@ -317,41 +298,32 @@ window.I18N = {
     footer:{ tagline:"Individuelle Web-Systeme." },
     proposta:{
       tag:"Erstellen Sie Ihr Angebot",
-      h1Html:'Wählen Sie, was Sie <span class="grad-text">brauchen.</span><br>Sehen Sie die Investition <span class="grad-text">sofort.</span>',
-      p:"Wählen Sie die Projektart und die Funktionen, die für Ihr Unternehmen sinnvoll sind. Der Betrag aktualisiert sich bei jeder Auswahl. Am Ende erhalten Sie eine Zusammenfassung per E-Mail — unverbindlich."
+      h1Html:'Ein Preis <span class="grad-text">pro Monat.</span><br>Die Erstellung <span class="grad-text">ist inklusive.</span>',
+      p:"Wählen Sie den Plan. Zwölf Monate. Die erste Monatszahlung per Pix startet die Arbeit. Am Ende gehört der Code Ihnen. Eine .com.br-Domain kostet R$ 40 im Jahr und bleibt auf Ihren Namen."
     },
-    group1:{ title:"1. Projektart", desc:"Wählen Sie die Grundlage Ihres Projekts (eine Option auswählen)." },
-    group2:{ title:"2. Zusätzliche Funktionen", desc:"Wählen Sie so viele wie gewünscht — jede erhöht die anfängliche Investition." },
-    group3:{ title:"3. Wiederkehrender Plan (optional)", desc:"Monatliche Support- und Weiterentwicklungspläne — separat von der anfänglichen Investition abgerechnet." },
+    group1:{ title:"1. Plan", desc:"Wählen Sie einen. Die Erstellung steckt in der Monatszahlung. Übrige Anpassungsstunden verfallen am Monatsende." },
+    group2:{ title:"2. Aufsicht (optional)", desc:"Kommt zur Monatszahlung dazu. Sie wacht über den Ablauf, ohne Extra-Stunde für Änderungen." },
     item:{
-      landing:{ title:"Conversion-Landingpage", desc:"Einzelseite mit hoher Conversion, ergebnisorientiertem Text und Call-to-Action-Tests.", d1:"Ladezeit auf unter 2 Sekunden optimiert, auch bei schwacher Verbindung", d2:"On-Page-SEO-Struktur von Anfang an bereit", d3:"Tracking für jeden Klick und jede Formularübermittlung eingerichtet", d4:"Layout pixelgenau auf jeder Bildschirmgröße getestet" },
-      institucional:{ title:"Unternehmenswebsite", desc:"4–6 responsive Seiten, Kontaktformular und grundlegendes technisches SEO.", d1:"Semantischer, barrierefreier Code, ohne generische Website-Baukästen", d2:"Formulare gegen automatisierte Übermittlungen (Spam/Bots) geschützt", d3:"Sitemap und strukturierte Daten suchmaschinenfertig geliefert", d4:"Sicherheitszertifikat und Schutz-Header konfiguriert" },
-      sistema:{ title:"Individuelles System / Plattform", desc:"Login, Datenbank und Admin-Bereich, entworfen für den tatsächlichen Arbeitsablauf Ihres Unternehmens.", d1:"Passwörter durch starkes Hashing geschützt — niemals im Klartext gespeichert", d2:"Sensible Daten Ende-zu-Ende verschlüsselt, auch innerhalb der Datenbank", d3:"Vollständiges Audit-Protokoll: jeder Zugriff und jede Änderung wird erfasst", d4:"Strenge Berechtigungskontrollen, die verhindern, dass ein Benutzer auf die Daten eines anderen zugreift", d5:"Datenvalidierung auf jeder Ebene, vor jeder Speicherung", d6:"Versionierte Datenbank, die sich weiterentwickelt, ohne den Verlauf zu verlieren" },
-      automacao:{ title:"Individuelle Automatisierung / Integration", desc:"Content-Pipelines und API-Integrationen, die Informationen ohne manuellen Aufwand veröffentlichen oder synchronisieren.", d1:"Wiederkehrende Aufgaben automatisiert und im Hintergrund laufend", d2:"Authentifizierte, verschlüsselte Integration mit externen Systemen", d3:"Überwachung mit automatischen Warnungen im Fehlerfall", d4:"Automatische Wiederholung bei vorübergehenden Fehlern" },
-      pagina:{ title:"Zusätzliche Seite", desc:"Über die im Basispaket enthaltene Standardanzahl hinaus.", d1:"Gleicher Performance- und Responsive-Standard wie die Hauptseiten", d2:"In dieselbe technische SEO-Struktur wie der Rest der Website eingebunden" },
-      blog:{ title:"Integrierter Blog", desc:"Content-Veröffentlichung mit Kategorien und Suche.", d1:"Einfaches Veröffentlichungs-Panel, ohne Code-Kenntnisse", d2:"Suchoptimierte URLs für jeden Artikel", d3:"Sofortige interne Schlagwortsuche" },
-      ecommerce:{ title:"Online-Shop / E-Commerce", desc:"Produktkatalog, Warenkorb und Checkout.", d1:"Zahlungen mit Ende-zu-Ende-Verschlüsselung verarbeitet", d2:"Bestand wird bei jedem Verkauf automatisch aktualisiert", d3:"Betrugsschutz bei Transaktionen", d4:"Bestellbestätigung wird automatisch versendet" },
-      login:{ title:"Login & Benutzerbereich", desc:"Sichere Authentifizierung und ein eigener Bereich pro Konto.", d1:"Passwörter niemals im Klartext gespeichert — immer durch starkes Hashing geschützt", d2:"Sitzungen gegen Hijacking und unbefugte Wiederverwendung geschützt", d3:"Sichere Passwort-Wiederherstellung, ohne Kontodaten preiszugeben", d4:"Vollständige Trennung der Daten unterschiedlicher Konten" },
-      painel:{ title:"Admin-Bereich", desc:"Verwaltung von Inhalten, Benutzern und Daten durch Ihr eigenes Team.", d1:"Konfigurierbare Berechtigungen je Benutzertyp — wer was sieht und bearbeitet", d2:"Vollständiges Protokoll, wer was wann geändert hat", d3:"Datenvalidierung vor jeder Speicherung, um inkonsistente Informationen zu vermeiden" },
-      pagamentos:{ title:"Zahlungsintegration", desc:"Sofortüberweisung, Kartenzahlung und Zahlschein direkt in Ihrer Website oder Ihrem System.", d1:"Keine Kartendaten laufen über Ihre Server oder werden dort gespeichert", d2:"Zahlungsbestätigung wird direkt beim Finanzinstitut validiert", d3:"Automatischer Abgleich zwischen Bestellungen und eingegangenen Zahlungen" },
-      apis:{ title:"Automatisierung mit externen APIs", desc:"Integration mit Tools und Systemen, die Sie bereits nutzen.", d1:"Authentifizierte, verschlüsselte Kommunikation zwischen Systemen", d2:"Automatischer Wiederholungsversuch bei vorübergehendem Fehler", d3:"Protokollierung jedes Aufrufs, was die Fehlerdiagnose erleichtert" },
-      mobile:{ title:"Mobile App", desc:"Native Ergänzung zum Web-System, für iOS und Android.", d1:"Gleiche sichere Authentifizierungsebene wie das Hauptsystem", d2:"Daten werden in Echtzeit mit der Web-Plattform synchronisiert", d3:"Teilweise Funktionsfähigkeit auch bei instabiler Internetverbindung" },
-      multilingue:{ title:"Mehrsprachige Inhalte", desc:"Website oder System in mehr als einer Sprache verfügbar.", d1:"Organisierte Übersetzungsstruktur, ohne die gesamte Website zu duplizieren", d2:"Automatische Erkennung der Besuchersprache", d3:"SEO separat für jede Sprache konfiguriert" },
-      seo:{ title:"Fortgeschrittenes technisches SEO", desc:"Struktur, Performance und Daten für Suchmaschinen optimiert.", d1:"Ladegeschwindigkeit optimiert nach den von Google verwendeten Kennzahlen", d2:"Strukturierte Daten für bessere Sichtbarkeit in den Suchergebnissen", d3:"Behebung technischer Fehler, die die Indexierung beeinträchtigen" },
-      identidade:{ title:"Visuelle Identität / Logo", desc:"Logo, Farbpalette und grundlegende Markenrichtlinien.", d1:"Dateien im Vektorformat geliefert, einsatzbereit für jeden Zweck", d2:"Versionen für helle und dunkle Hintergründe angepasst", d3:"Kurzleitfaden zur Markenanwendung" },
-      manutBasica:{ title:"Grundlegende monatliche Wartung", desc:"Hosting, Backup und Monitoring.", d1:"Automatische Backups, regelmäßig getestet", d2:"Kontinuierliche Überwachung der Website-Verfügbarkeit", d3:"Sicherheitszertifikat wird automatisch erneuert" },
-      manutCompleta:{ title:"Umfassende monatliche Wartung", desc:"Alles aus dem Basisplan, plus kleine Änderungen und kontinuierliche Weiterentwicklung.", d1:"Alles aus dem Basisplan", d2:"Priorisierter Support im Problemfall", d3:"Monatlicher Zyklus kleiner Verbesserungen und Anpassungen" }
+      entrada:{ title:"Einstieg", desc:"Eine Seite, mit einem Ziel. Formular oder WhatsApp-Button.", d1:"1 Stunde Anpassung pro Monat", d2:"12 Monate · etwa R$ 1.080 im Jahr", d3:"Server, Zertifikat, DNS und Website-Backup", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
+      institucional:{ title:"Unternehmenswebsite", desc:"Bis zu 6 Seiten, mit Formular, WhatsApp und grundlegendem technischen SEO.", d1:"2 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 1.800 im Jahr", d3:"Server, Zertifikat, DNS und Website-Backup", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
+      automacao:{ title:"Automatisierung", desc:"Ein Ablauf, mit Alarm wenn er stoppt. Kleine Datenbank inklusive.", d1:"5 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 4.680 im Jahr", d3:"Ein Ausfall des Ablaufs verbraucht die Stunden nicht", d4:"Eine Drittanbieter-API, die jeden Tag läuft, kann die Aufsicht dazunehmen" },
+      sistema:{ title:"System auf fertiger Basis", desc:"Ein bestehender Ablauf, Login und Bereich. Kleine Datenbank inklusive.", d1:"12 Stunden Anpassung pro Monat", d2:"12 Monate · etwa R$ 8.280 im Jahr", d3:"Ein Ablauf von null geht in den individuellen Plan", d4:"Ein Mangel am Gelieferten verbraucht in den ersten 60 Tagen die Stunde nicht" },
+      personalizado:{ title:"Individuell", desc:"Wenn der Bedarf nicht in die Pläne oben passt.", d1:"Wir prüfen den Fall", d2:"Der Preis wird danach festgelegt", d3:"Ein Ablauf von null kommt hierher", d4:"Die 12 Monate gelten, sobald der Preis steht" },
+      loja:{ title:"Shop", desc:"Schaufenster mit Preis und Bestellung, auf dem Website-Plan.", d1:"R$ 290 pro Monat", d2:"Aufsicht über den Shop-Ablauf", d3:"Keine Extra-Stunde für Änderungen", d4:"Pix-, Karten- und Boleto-Gebühren bleiben auf dem Konto des Verkäufers" },
+      api:{ title:"API, die jeden Tag läuft", desc:"Ein Drittanbieter-Dienst, der den ganzen Tag verbunden ist.", d1:"R$ 290 pro Monat", d2:"Aufsicht über den Ablauf", d3:"Die Gebühr des Drittanbieters ist separat", d4:"Direkt auf Ihrem Konto oder mit Deckel in der Monatszahlung" }
     },
     summary:{
-      title:"Ihr Angebot", empty:"Noch keine Elemente ausgewählt.",
-      investInicial:"Anfängliche Investition", recorrenciaMensal:"Monatlich wiederkehrend",
+      title:"Ihr Angebot", empty:"Noch kein Plan ausgewählt.",
+      recorrenciaMensal:"Monatszahlung",
       saveBtn:"Speichern und per E-Mail erhalten", namePh:"Ihr Name", emailPh:"Ihre beste E-Mail-Adresse",
       sendBtn:"Angebot senden", hint:"Wir öffnen Ihr E-Mail-Programm mit dem versandfertigen Angebot.",
       confirmMsg:"Ihr E-Mail-Programm wurde mit dem fertigen Angebot geöffnet. Einfach dort auf Senden klicken.",
-      selectAtLeast:"Wählen Sie mindestens ein Element aus, bevor Sie fortfahren.",
-      verMais:"Mehr Details anzeigen", verMenos:"Weniger anzeigen"
+      selectAtLeast:"Wählen Sie einen Plan, bevor Sie fortfahren.",
+      verMais:"Mehr Details anzeigen", verMenos:"Weniger anzeigen",
+      termNote:"12 Monate. Die erste Monatszahlung per Pix startet die Arbeit. Eine Stunde über dem Plan kostet R$ 280 und verfällt."
     },
-    mail:{ intro:"Neues Angebot, erstellt über die 9bitts-Website", nameLabel:"Name", emailLabel:"E-Mail", itemsHeader:"Ausgewählte Elemente:", investLabel:"Anfängliche Investition:", recorLabel:"Monatlich wiederkehrend:", subjectPrefix:"9bitts-Angebot - ", defaultContact:"Neuer Kontakt" }
+    mail:{ intro:"Neues Angebot, erstellt über die 9bitts-Website", nameLabel:"Name", emailLabel:"E-Mail", itemsHeader:"Gewählter Plan:", investLabel:"Monatszahlung:", recorLabel:"Monatszahlung:", subjectPrefix:"9bitts-Angebot - ", defaultContact:"Neuer Kontakt", termNote:"Laufzeit 12 Monate. Erstellung inklusive. .com.br-Domain: R$ 40 im Jahr, auf den Namen des Kunden. Stunde über dem Plan: R$ 280, ohne Übertrag." }
+
   }
 };
 
